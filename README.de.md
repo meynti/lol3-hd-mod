@@ -1,0 +1,138 @@
+# LoL3 HD Mod
+[English](README.md) · [Download](https://github.com/meynti/lol3-hd-mod/releases/latest) · [Neuerungen](CHANGELOG.md)
+
+**Inoffizielle, kostenlose Fan-Mod für das Spiel *Lands of Lore III*** (Westwood Studios, 1999). Sie bringt neue, scharfe Texturen, Breitbild und Fehlerbehebungen auf heutige PCs. Das Originalspiel bleibt dabei das Originalspiel: Geschichte, Kämpfe, Rätsel, Figuren und Spielstände werden nicht verändert.
+
+> ## 🔁 F12: alte und neue Grafik umschalten
+> **Drücke im Spiel jederzeit F12**, um zwischen Originaltexturen und neuen Texturen zu wechseln. Nochmal F12 schaltet zurück. Es wird dabei nichts gelöscht oder verändert.
+
+> **Du brauchst eine eigene, rechtmäßig erworbene Kopie des Spiels.** Hier gibt es kein Spiel, keine Spieldateien und keine daraus erzeugten Bilder. Unterstützt wird zurzeit die deutsche GOG-Fassung.
+
+## Rechtliches
+- *Lands of Lore* und alle zugehörigen Namen, Marken, Bilder, Töne, Texte und Programme gehören Electronic Arts Inc. beziehungsweise den jeweiligen Rechteinhabern. Wir erheben darauf keinerlei Anspruch.
+- Dieses Projekt ist **inoffiziell**. Der Name des Spiels wird nur genannt, um zu sagen, wofür die Mod gedacht ist. Es steht in keiner Verbindung zu Electronic Arts, Westwood Studios oder GOG und wird von ihnen weder unterstützt noch gebilligt.
+- Es ist **nicht kommerziell**: kein Verkauf, keine Werbung, keine Spenden.
+- Der Download enthält nur eigenen Code, frei nutzbares CC0-Material und die unten genannten freien Komponenten. Er enthält **keine** Spieldateien, keinen Programmcode des Spiels und keine Texturen aus kostenpflichtigen Sammlungen.
+- Die Spieldateien auf deiner Festplatte werden nicht verändert. Die Mod arbeitet in einer eigenen Kopie. Ein Kopierschutz wird nicht umgangen.
+- Die Mod kommt ohne Gewähr. Soweit gesetzlich zulässig, haften wir nicht für Schäden. Sichere deine Spielstände.
+- **Rechteinhaber:** Wenn etwas an diesem Projekt nicht in Ordnung ist, bitte ein Issue eröffnen. Wir kümmern uns umgehend darum und entfernen beanstandete Inhalte.
+
+## Was ist neu?
+- **Vollbild und Breitbild** statt 4:3, mit angepasster Oberfläche und Maus
+- **Neue Oberflächen** für Wände, Böden, Holz, Metall, Stein und Pflanzen, aus freien Fotoscans
+- **Hochgerechnete Originalbilder** für alles, was einzigartig ist: Gemälde, Waffen, Schilder, Gegenstände
+- **Überarbeitete Effekte** wie Rauch, Nebel, Blitze und Eis. Einige bleiben original, weil sie bearbeitet schlechter aussahen
+- **Schärfe auch in der Ferne** und flüssigere Übergänge
+- **Alte Fehler behoben**, darunter mehrere Abstürze
+- **Absturzbericht**, den du vorher lesen kannst und der nur mit deinem Klick verschickt wird
+
+In dem Projekt steckt sehr viel Handarbeit. Über 10.000 Texturen in 18 Gebieten wurden zugeordnet, neu aufgebaut oder hochgerechnet und geprüft. Dinge mit mehreren Zuständen, etwa heil, beschädigt und zerbrochen, wurden immer zusammen bearbeitet, damit alles erkennbar bleibt.
+
+## Vorher und nachher
+Links Originaltexturen, rechts die Mod, beide mit unserem Renderer. **Bild anklicken: Dort lässt sich der Regler verschieben.**
+
+[![Bäume im Wald](docs/bilder/wald-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
+
+[![Mauer und Tor in der Stadt](docs/bilder/tor-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
+
+[![Holzboden im Herrenhaus](docs/bilder/holz-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
+
+## Warum sehen Figuren und Kreaturen aus wie früher?
+Das ist Absicht. *Lands of Lore III* zeichnet sie nicht als normale 3D-Modelle, sondern aus vielen übereinanderliegenden Bildschichten. Daraus setzt das Spiel in jedem Moment ein neues Bild zusammen, passend zu Blickwinkel und Entfernung.
+
+- **Fertig hochrechnen geht nicht:** Es gibt keine feste Bildmenge, die man einmal austauschen könnte.
+- **Während des Spiels hochrechnen** war im Versuch zu langsam und legte zum Beispiel eine Steinstruktur auf Fell.
+- **Eigene 3D-Skelette** und feiner gezeichnete Schichten haben wir ebenfalls ausprobiert. Technisch ging einiges, aber die Figuren verloren ihren Charme.
+
+Darum bleiben sie original. Gerade diese Figuren machen das Spiel unverwechselbar.
+
+## Wie funktioniert das?
+**Der Renderer.** Das Spiel spricht mit der Grafikkarte über *Glide*, die Schnittstelle der alten 3dfx-Karten. Wir ersetzen nur diese Grafikbibliothek (`glide2x.dll`) durch eine selbst geschriebene. Sie nimmt die Zeichenbefehle des Spiels entgegen und gibt sie in hoher Auflösung über OpenGL aus. Bewegung, Kampf, Regeln und Skripte rechnet weiterhin das Original.
+
+**Die Texturen.** Lädt das Spiel ein Bild, berechnet der Renderer daraus einen Fingerabdruck. Gibt es dazu ein neues Bild, wird es gezeigt, sonst das Original. So bleibt jede Fläche an ihrem Platz.
+
+**Breitbild und Fehlerbehebungen.** Einige Grenzen des Spiels stammen aus der Zeit von 640 × 480. Der Renderer passt sie beim Start nur im Arbeitsspeicher an. Die Programmdatei des Spiels bleibt unverändert.
+
+## Installation
+**Voraussetzung:** die deutsche GOG-Fassung von *Lands of Lore III*, installiert auf deinem PC, und etwa 30 GB freier Platz.
+
+### Windows
+1. Unter [Releases](https://github.com/meynti/lol3-hd-mod/releases/latest) nur **`LoL3-HD-Mod-Setup-….exe`** laden. Die übrigen Dateien holt das Setup selbst.
+2. Setup starten. Falls Windows warnt, siehe [Windows-Warnung](#windows-warnung-warum-sie-kommt-und-was-du-tun-kannst). Administratorrechte sind nicht nötig.
+3. Das Setup findet dein Spiel, prüft Grafikkarte und Speicherplatz und schätzt die Dauer. Danach entscheidest du, ob es losgeht.
+4. Beste oder schnelle Qualität wählen. Dein PC berechnet die Texturen jetzt selbst.
+5. Über **„LoL3 HD Mod starten“** auf dem Desktop oder im Startmenü spielen.
+
+### Linux
+1. **`LoL3-HD-Mod-Setup-Linux-….run`** laden, ausführbar machen und starten.
+2. Benötigt werden Wine, Gamescope und Zenity. Entwickelt und getestet wird unter Kubuntu.
+3. Weiter wie unter Windows.
+
+| | Ungefähr |
+|---|---|
+| Beste Qualität, starke Grafikkarte (RX 9070 XT) | etwa 5 bis 6 Stunden (aus dem Tempo einzelner Bilder geschätzt) |
+| Schnelle Qualität, etwas weniger fein | etwa 35 Minuten mit einer RX 9070 XT (kompletter Lauf samt Download der Rechenprogramme gemessen), etwa 2 Stunden ganz ohne Grafikkarte auf einem Prozessor mit 12 Kernen |
+| Freier Speicher | 30 GB während des Bauens, danach etwa 20 GB belegt |
+| Download | etwa 0,6 GB |
+
+Du kannst jederzeit unterbrechen, danach geht es an derselben Stelle weiter. Bei Updates wird nur neu gerechnet, was sich wirklich geändert hat.
+
+**Stand der Tests:** Der komplette Bau in schneller Qualität ist unter Linux geprüft. Unter Windows wurde die Mod bisher nur mit Wine geprüft. „Beste Qualität“ ist noch nicht komplett durchgelaufen. Rückmeldungen bitte als [Issue](https://github.com/meynti/lol3-hd-mod/issues).
+
+### Was wird installiert und warum?
+Alles landet in einem eigenen Ordner deines Benutzerkontos, unter Windows `%LOCALAPPDATA%\LoL3-HD-Mod`, unter Linux `~/.local/share/LoL3-HD-Mod`. Dein Original wird nur gelesen.
+
+| Was | Warum |
+|---|---|
+| Kopie deines Spiels | Damit dein Original unverändert bleibt |
+| `glide2x.dll` und `LoL3HD.ini` | Unser Renderer und seine Einstellungen: zeichnet das Spiel in hoher Auflösung und Breitbild |
+| Starter und `Waechter.exe` | Startet das Spiel, prüft auf Updates und schreibt nach einem Absturz einen lesbaren Bericht |
+| Freie Fotoscans und Baumbilder (CC0) | Grundlage der neuen Oberflächen |
+| Python, ONNX Runtime, NumPy, Pillow, OpenCV | Damit berechnet dein PC die Texturen. Das Setup lädt sie direkt von python.org, PyPI und dem Projekt python-build-standalone und prüft jede Datei. Sie liegen nur im Ordner der Mod und ändern nichts an einem vorhandenen Python |
+| Zwei Modelle zum Hochrechnen (PBRify Remix, CC0) | Machen aus kleinen Originalbildern große |
+| Neue Texturen | Von deinem PC berechnet, sie bleiben auf deinem PC |
+| Verknüpfungen | Starten, Updates, Absturzberichte und Deinstallieren |
+
+**Entfernen:** Im Startmenü „Mod deinstallieren“ (Linux: „LoL3 HD Mod deinstallieren“). Spielstände bleiben erhalten, dein Original ist unverändert.
+
+### Windows-Warnung: warum sie kommt und was du tun kannst
+Windows kann beim Setup warnen oder die Datei blockieren. **Warum?** Das Setup hat kein gekauftes Zertifikat, denn das kostet jedes Jahr Geld und dies ist ein kostenloses Hobbyprojekt. Dazu ist die Datei neu und wenig verbreitet, und sie lädt weitere Dateien nach und kopiert Programme. Solches Verhalten stufen Virenscanner vorsichtshalber als verdächtig ein, auch wenn es harmlos ist.
+
+**Zuerst prüfen, ob deine Datei echt ist.** Lade nur von dieser Seite. Öffne dann PowerShell im Download-Ordner:
+```powershell
+Get-FileHash .\LoL3-HD-Mod-Setup-*.exe
+```
+Der Wert muss mit der Zeile in `SHA256SUMS` beim selben Release übereinstimmen. **Stimmt er nicht, starte die Datei nicht und lösche sie.**
+
+- **Blaues Fenster „Der Computer wurde durch Windows geschützt“ (SmartScreen):** „Weitere Informationen“ anklicken, dann „Trotzdem ausführen“.
+- **Der Browser hält den Download zurück:** in der Downloadliste bei der Datei „Beibehalten“ wählen.
+- **Defender hat die Datei entfernt:** „Windows-Sicherheit“ → „Viren- & Bedrohungsschutz“ → „Schutzverlauf“, den Eintrag öffnen und unter „Aktionen“ wiederherstellen oder zulassen. Das gilt dann nur für diese Datei.
+- **Bitte schalte den Virenschutz nicht aus.** Das ist nicht nötig.
+- **Du bist unsicher?** Dann installiere nicht, sondern eröffne ein [Issue](https://github.com/meynti/lol3-hd-mod/issues) mit dem Namen der Meldung. Einen Fehlalarm kann man Microsoft [kostenlos melden](https://www.microsoft.com/wdsi/filesubmission).
+
+Updates prüft die Mod selbst: Jedes neue Setup trägt unsere eigene digitale Signatur und startet nur, wenn sie stimmt.
+
+### Warum muss mein PC das selbst rechnen?
+Hochgerechnete Bilder sind aus den Originalbildern des Spiels entstanden, und die gehören nicht uns. Deshalb verteilen wir sie nicht. Dein PC erzeugt sie aus deiner eigenen Spielkopie, und sie bleiben bei dir. Bitte gib sie nicht weiter. Nach dem Download läuft alles ohne Internet, es werden keine Bilder verschickt.
+
+## Absturzbericht und Datenschutz
+Nach einem Absturz fragt ein Fenster, ob du einen Bericht senden möchtest. Du siehst vorher den genauen Text. **Ohne deinen Klick wird nichts gesendet.**
+- **Enthalten:** Version, Betriebssystem, Prozessor, Arbeitsspeicher, Grafikkarte, Treiber, Auflösung, Fehler, Gebiet, Spieldauer
+- **Nicht enthalten:** Name, PC-Name, Ordnerpfade, Spielstände, Bildschirmfotos
+- Beim Senden öffnet sich ein fertig ausgefülltes Formular auf GitHub. Erst dort schickst du den Bericht ab, als **öffentliches** Issue mit deinem eigenen Konto. Dein GitHub-Name ist dort sichtbar.
+
+## Verwendetes Material
+- Fotoscans von [Poly Haven](https://polyhaven.com) und [ambientCG](https://ambientcg.com), Lizenz CC0. Die genaue Liste steht in [QUELLEN.tsv](QUELLEN.tsv).
+- Hochrechnen mit den Modellen von *PBRify Remix*, Lizenz CC0
+- Gerechnet wird mit [ONNX Runtime](https://onnxruntime.ai), Lizenz MIT. Das Setup lädt es und Python direkt von den offiziellen Quellen.
+- Wissen über die Dateiformate des Spiels aus [KForestland/Lands-of-lore-3-re](https://github.com/KForestland/Lands-of-lore-3-re), Lizenz MIT
+- Alle Lizenzen im Einzelnen: [LIZENZEN.md](LIZENZEN.md)
+- Die genannten Anbieter haben mit diesem Projekt nichts zu tun und unterstützen es nicht.
+
+Bei der Entwicklung wurden KI-Werkzeuge eingesetzt, sowohl beim Programmieren als auch beim Hochrechnen der Bilder.
+
+## Lizenz
+Unser eigener Code steht unter der [MIT-Lizenz](LICENSE). Die Werkzeuge für die Texturen liegen lesbar im Setup, Renderer und Setup gibt es bisher nur als fertige Programme. Die Lizenz gilt nur für diesen Code, nicht für *Lands of Lore III* und nicht für Bilder, die dein PC aus dem Spiel erzeugt.
+
+## Danke
+An Westwood Studios für ein Spiel, das uns nach so vielen Jahren noch beschäftigt.
