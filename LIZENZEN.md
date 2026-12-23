@@ -1,12 +1,15 @@
 # Lizenzen
 Inoffizielles Fan-Projekt. Nicht verbunden mit Electronic Arts oder Westwood, nicht von ihnen unterstützt. „Lands of Lore“ gehört den jeweiligen Rechteinhabern.
-Das Spiel selbst ist nicht enthalten. Nötig ist eine eigene, gekaufte Fassung (GOG, deutsch). Hochgerechnete Texturen entstehen nur auf dem eigenen PC und dürfen nicht weitergegeben werden.
+Das Spiel selbst ist nicht enthalten. Nötig ist eine eigene, gekaufte Fassung (GOG, deutsch oder englisch). Hochgerechnete Texturen entstehen nur auf dem eigenen PC und dürfen nicht weitergegeben werden.
 
 ## In diesem Paket
 | Was | Herkunft | Lizenz |
 |---|---|---|
 | Programme, Setup und Renderer | dieses Projekt | MIT, siehe LICENSE im Repository |
 | Fotos und Modelle für Stein, Holz, Boden, Pflanzen | Poly Haven und ambientCG, Liste in QUELLEN.tsv | CC0 1.0 |
+| Fotos für Mauern, Böden und Fels (`Stoffe/Flaechen`), Buchrücken | Poly Haven und ambientCG, Liste in QUELLEN.tsv | CC0 1.0 |
+| Zwei Gemälde: Bronzino „Bildnis eines jungen Mannes“, Géricault „Offizier der Gardejäger“ | Metropolitan Museum of Art (Open Access); Foto von Wilfredo Rafael Rodriguez Hernandez, Wikimedia Commons | CC0 1.0 |
+| Foto der Erde, Raumsonde Galileo, 1990 (ARC-1990-AC91-2008) | NASA. Die NASA unterstützt dieses Projekt nicht. | kein Urheberrecht nach den Bildregeln der NASA, nicht CC0 |
 | Modelle zum Hochrechnen (4x-PBRify), hier im ONNX-Format | PBRify_Remix von Kim2091 | CC0 1.0 |
 | Wissen über die Dateiformate des Spiels | KForestland/Lands-of-lore-3-re | MIT, Text unten |
 

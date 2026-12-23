@@ -2,6 +2,17 @@
 
 ## Deutsch
 
+### v0.4.0
+
+- Neu: Fast 300 Mauern, Böden, Felsen, Rinden und Flächen der Portalwelten bestehen jetzt aus echten Fotoscans (CC0). Bisher waren sie nur hochgerechnet.
+- Neu: Wasserfall, Bücherreihen und Flecken am Boden sind neu gemacht.
+- Neu: Zwei Gemälde und das Bild der Erde stammen jetzt aus freien Aufnahmen desselben Bildes.
+- Besser: Tannen sind dichter und kräftiger grün, tote Nadelbäume in Gladstone wieder kahl.
+- Besser: Hecken, Efeu und Ranken haben wieder Tiefe. Rosen und Schneetannen sind so hell wie im Original.
+- Behoben: In dichten Hecken gab es unten Lücken, durch die der helle Hintergrund schien.
+- Behoben: Einige Flächen, darunter ein Waldboden, zeigten noch einen alten Stand.
+- Beim Update lädt das Setup rund 0,1 GB und rechnet nur, was sich geändert hat.
+
 ### v0.3.1
 
 - Neu: Die englische GOG-Fassung wird unterstützt, unter Windows und Linux.
@@ -25,6 +36,17 @@
 - Mit F12 wechselst du im Spiel jederzeit zwischen alter und neuer Grafik.
 
 ## English
+
+### v0.4.0
+
+- New: almost 300 walls, floors, rocks, barks and portal world surfaces are now made from real photo scans (CC0). Until now they were only upscaled.
+- New: the waterfall, rows of books and stains on the ground have been remade.
+- New: two paintings and the picture of the Earth now come from free photographs of the very same picture.
+- Better: firs are denser and a richer green, dead conifers in Gladstone are bare again.
+- Better: hedges, ivy and vines have depth again. Roses and snowy firs are as bright as in the original.
+- Fixed: dense hedges had gaps at the bottom where the bright background showed through.
+- Fixed: some surfaces, including a forest floor, still showed an old state.
+- The update downloads about 0.1 GB and only recalculates what has changed.
 
 ### v0.3.1
 

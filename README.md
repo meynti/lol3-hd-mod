@@ -19,8 +19,8 @@
 
 ## What's new?
 - **Fullscreen and widescreen** instead of 4:3, with adapted interface and mouse input
-- **New surfaces** for walls, floors, wood, metal, stone and plants, made from free photo scans
-- **Upscaled original images** for everything unique: paintings, weapons, signs, items
+- **New surfaces** for walls, floors, wood, metal, stone and plants, made from free photo scans. In v0.4.0 almost 300 more, across all worlds of the game
+- **Upscaled original images** for everything unique: most paintings, weapons, signs, items
 - **Reworked effects** such as smoke, fog, lightning and ice. Some stay original because they looked worse when edited
 - **Sharp detail in the distance** and smoother transitions
 - **Old bugs fixed**, including several crashes
@@ -31,11 +31,23 @@ A great deal of manual work went into this. More than 10,000 textures across 18 
 ## Before and after
 Original textures on the left, the mod on the right, both with our renderer. **Click an image to move the slider yourself.**
 
+[![Dragon gate](docs/bilder/drachentor-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
+
+[![Rock wall in the desert](docs/bilder/wueste-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
+
+[![Dungeon under Gladstone](docs/bilder/kerker-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
+
+[![Fountain and ivy in Gladstone](docs/bilder/brunnen-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
+
+[![City gate](docs/bilder/stadttor-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
+
 [![Trees in the forest](docs/bilder/wald-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
 
-[![Wall and gate in the city](docs/bilder/tor-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
+[![Alley with timbered house](docs/bilder/gasse-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
 
-[![Wooden floor in the manor](docs/bilder/holz-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
+[![Portal world of the Ruloi](docs/bilder/ruloi-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
+
+[![Floor in the manor](docs/bilder/holz-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
 
 ## Why do characters and creatures look the way they used to?
 That is on purpose. *Lands of Lore III* does not draw them as regular 3D models but from many stacked image layers. From these the game assembles a new picture at every moment, to match the viewing angle and distance.
@@ -70,10 +82,10 @@ So they stay original. These characters are a big part of what makes the game un
 
 | | Approximately |
 |---|---|
-| Best quality, fast graphics card (RX 9070 XT) | about 5 to 6 hours (estimated from the speed of single images) |
+| Best quality, fast graphics card (RX 9070 XT) | about 8.5 to 10 hours (estimated by the setup, not yet run from start to finish) |
 | Fast quality, slightly less fine | about 35 minutes with an RX 9070 XT (complete run measured, including download of the computation software), about 2 hours without any graphics card on a 12-core processor |
 | Free disk space | 30 GB while building, about 20 GB used afterwards |
-| Download | about 0.6 GB |
+| Download | about 0.7 GB |
 
 You can stop at any time and continue later from the same point. Updates only recompute what has actually changed.
 
@@ -126,6 +138,7 @@ After a crash, a window asks whether you want to send a report. You see the exac
 
 ## Material used
 - Photo scans from [Poly Haven](https://polyhaven.com) and [ambientCG](https://ambientcg.com), licensed CC0. The full list is in [QUELLEN.tsv](QUELLEN.tsv).
+- Two paintings (Bronzino, Géricault) from free CC0 photographs of the very same pictures, and a NASA photo of the Earth. NASA does not endorse this project.
 - Upscaling with the *PBRify Remix* models, licensed CC0
 - Computation uses [ONNX Runtime](https://onnxruntime.ai), licensed MIT. The setup downloads it and Python directly from the official sources.
 - Knowledge of the game's file formats from [KForestland/Lands-of-lore-3-re](https://github.com/KForestland/Lands-of-lore-3-re), licensed MIT

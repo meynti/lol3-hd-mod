@@ -19,8 +19,8 @@
 
 ## Was ist neu?
 - **Vollbild und Breitbild** statt 4:3, mit angepasster Oberfläche und Maus
-- **Neue Oberflächen** für Wände, Böden, Holz, Metall, Stein und Pflanzen, aus freien Fotoscans
-- **Hochgerechnete Originalbilder** für alles, was einzigartig ist: Gemälde, Waffen, Schilder, Gegenstände
+- **Neue Oberflächen** für Wände, Böden, Holz, Metall, Stein und Pflanzen, aus freien Fotoscans. Mit v0.4.0 kamen fast 300 weitere dazu, in allen Welten des Spiels
+- **Hochgerechnete Originalbilder** für alles, was einzigartig ist: die meisten Gemälde, Waffen, Schilder, Gegenstände
 - **Überarbeitete Effekte** wie Rauch, Nebel, Blitze und Eis. Einige bleiben original, weil sie bearbeitet schlechter aussahen
 - **Schärfe auch in der Ferne** und flüssigere Übergänge
 - **Alte Fehler behoben**, darunter mehrere Abstürze
@@ -31,11 +31,23 @@ In dem Projekt steckt sehr viel Handarbeit. Über 10.000 Texturen in 18 Gebieten
 ## Vorher und nachher
 Links Originaltexturen, rechts die Mod, beide mit unserem Renderer. **Bild anklicken: Dort lässt sich der Regler verschieben.**
 
+[![Drachentor](docs/bilder/drachentor-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
+
+[![Felswand in der Wüste](docs/bilder/wueste-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
+
+[![Kerker unter Gladstone](docs/bilder/kerker-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
+
+[![Brunnen und Efeu in Gladstone](docs/bilder/brunnen-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
+
+[![Stadttor](docs/bilder/stadttor-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
+
 [![Bäume im Wald](docs/bilder/wald-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
 
-[![Mauer und Tor in der Stadt](docs/bilder/tor-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
+[![Gasse mit Fachwerk](docs/bilder/gasse-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
 
-[![Holzboden im Herrenhaus](docs/bilder/holz-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
+[![Portalwelt der Ruloi](docs/bilder/ruloi-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
+
+[![Boden im Herrenhaus](docs/bilder/holz-geteilt.jpg)](https://meynti.github.io/lol3-hd-mod/)
 
 ## Warum sehen Figuren und Kreaturen aus wie früher?
 Das ist Absicht. *Lands of Lore III* zeichnet sie nicht als normale 3D-Modelle, sondern aus vielen übereinanderliegenden Bildschichten. Daraus setzt das Spiel in jedem Moment ein neues Bild zusammen, passend zu Blickwinkel und Entfernung.
@@ -70,10 +82,10 @@ Darum bleiben sie original. Gerade diese Figuren machen das Spiel unverwechselba
 
 | | Ungefähr |
 |---|---|
-| Beste Qualität, starke Grafikkarte (RX 9070 XT) | etwa 5 bis 6 Stunden (aus dem Tempo einzelner Bilder geschätzt) |
+| Beste Qualität, starke Grafikkarte (RX 9070 XT) | etwa 8,5 bis 10 Stunden (Schätzung des Setups, noch nicht komplett durchgelaufen) |
 | Schnelle Qualität, etwas weniger fein | etwa 35 Minuten mit einer RX 9070 XT (kompletter Lauf samt Download der Rechenprogramme gemessen), etwa 2 Stunden ganz ohne Grafikkarte auf einem Prozessor mit 12 Kernen |
 | Freier Speicher | 30 GB während des Bauens, danach etwa 20 GB belegt |
-| Download | etwa 0,6 GB |
+| Download | etwa 0,7 GB |
 
 Du kannst jederzeit unterbrechen, danach geht es an derselben Stelle weiter. Bei Updates wird nur neu gerechnet, was sich wirklich geändert hat.
 
@@ -126,6 +138,7 @@ Nach einem Absturz fragt ein Fenster, ob du einen Bericht senden möchtest. Du s
 
 ## Verwendetes Material
 - Fotoscans von [Poly Haven](https://polyhaven.com) und [ambientCG](https://ambientcg.com), Lizenz CC0. Die genaue Liste steht in [QUELLEN.tsv](QUELLEN.tsv).
+- Zwei Gemälde (Bronzino, Géricault) aus freien CC0-Aufnahmen derselben Bilder und ein Foto der Erde von der NASA. Die NASA unterstützt dieses Projekt nicht.
 - Hochrechnen mit den Modellen von *PBRify Remix*, Lizenz CC0
 - Gerechnet wird mit [ONNX Runtime](https://onnxruntime.ai), Lizenz MIT. Das Setup lädt es und Python direkt von den offiziellen Quellen.
 - Wissen über die Dateiformate des Spiels aus [KForestland/Lands-of-lore-3-re](https://github.com/KForestland/Lands-of-lore-3-re), Lizenz MIT
