@@ -6,7 +6,7 @@
 > ## 🔁 F12: switch between old and new graphics
 > **Press F12 at any time in the game** to switch between the original and the new textures. Press F12 again to switch back. Nothing is deleted or changed.
 
-> **You need your own, legally obtained copy of the game.** You will find no game, no game files and no images made from them here. The German GOG edition is currently supported.
+> **You need your own, legally obtained copy of the game.** You will find no game, no game files and no images made from them here. The **English and German GOG editions** are supported.
 
 ## Legal
 - *Lands of Lore* and all related names, trademarks, images, sounds, texts and software belong to Electronic Arts Inc. or their respective owners. We claim no rights to them.
@@ -54,17 +54,17 @@ So they stay original. These characters are a big part of what makes the game un
 **Widescreen and bug fixes.** Some of the game's limits date back to 640 × 480. The renderer adjusts them at startup, in memory only. The game's program file stays unchanged.
 
 ## Installation
-**You need:** the German GOG edition of *Lands of Lore III* installed on your PC, and about 30 GB of free space.
+**You need:** the English or German GOG edition of *Lands of Lore III* installed on your PC, and about 30 GB of free space.
 
 ### Windows
-1. From [Releases](https://github.com/meynti/lol3-hd-mod/releases/latest) download only **`LoL3-HD-Mod-Setup-….exe`**. The setup fetches the other files itself.
+1. From [Releases](https://github.com/meynti/lol3-hd-mod/releases/latest) download only **`LoL3-HD-Mod-Setup-English-….exe`**. (The file without “English” is the same setup in German.) The setup fetches the other files itself.
 2. Run the setup. If Windows shows a warning, see [Windows warning](#windows-warning-why-it-appears-and-what-you-can-do). Administrator rights are not required.
 3. The setup finds your game, checks graphics card and disk space, and estimates the time. Then you decide whether to start.
 4. Choose best or fast quality. Your PC now computes the textures itself.
-5. Play using **“LoL3 HD Mod starten”** on the desktop or in the start menu. The setup and menus are currently in German.
+5. Play using **“Play LoL3 HD Mod”** on the desktop or in the start menu.
 
 ### Linux
-1. Download **`LoL3-HD-Mod-Setup-Linux-….run`**, make it executable and run it.
+1. Download **`LoL3-HD-Mod-Setup-Linux-English-….run`**, make it executable and run it.
 2. Wine, Gamescope and Zenity are required. Developed and tested on Kubuntu.
 3. Continue as on Windows.
 
@@ -77,7 +77,10 @@ So they stay original. These characters are a big part of what makes the game un
 
 You can stop at any time and continue later from the same point. Updates only recompute what has actually changed.
 
-**Test status:** the complete build in fast quality has been tested on Linux. On Windows the mod has so far only been checked under Wine. “Best quality” has not been run from start to finish yet. Please send feedback as an [issue](https://github.com/meynti/lol3-hd-mod/issues).
+**Test status:** the complete build in fast quality has been tested on Linux. On Windows the mod has so far only been checked under Wine. Both the English and the German GOG edition have been installed and tried in the game there. “Best quality” has not been run from start to finish yet. Please send feedback as an [issue](https://github.com/meynti/lol3-hd-mod/issues).
+
+### English or German?
+The language of the **setup** and the language of the **game** are independent. Both setups accept both GOG editions, and the mod never changes the language, voices or texts of your game. All images that the textures are made from are identical in both editions. To change the language of the menus, run the other setup. Saved games from the German edition cannot be loaded in the English one: that is how the original game works.
 
 ### What is installed, and why?
 Everything goes into its own folder in your user account: `%LOCALAPPDATA%\LoL3-HD-Mod` on Windows, `~/.local/share/LoL3-HD-Mod` on Linux. Your original is only read.
@@ -93,7 +96,7 @@ Everything goes into its own folder in your user account: `%LOCALAPPDATA%\LoL3-H
 | New textures | Computed by your PC, and they stay on your PC |
 | Shortcuts | Play, updates, crash reports and uninstall |
 
-**Uninstall:** use “Mod deinstallieren” in the start menu (Linux: “LoL3 HD Mod deinstallieren”). Saves are kept and your original is unchanged.
+**Uninstall:** use “Uninstall Mod” in the start menu (Linux: “Uninstall LoL3 HD Mod”). Saves are kept and your original is unchanged.
 
 ### Windows warning: why it appears and what you can do
 Windows may show a warning or block the setup. **Why?** The setup has no purchased certificate, because that costs money every year and this is a free hobby project. The file is also new and not widely used, and it downloads further files and copies programs. Virus scanners treat such behaviour as suspicious to be on the safe side, even when it is harmless.

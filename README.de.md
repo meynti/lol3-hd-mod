@@ -6,7 +6,7 @@
 > ## 🔁 F12: alte und neue Grafik umschalten
 > **Drücke im Spiel jederzeit F12**, um zwischen Originaltexturen und neuen Texturen zu wechseln. Nochmal F12 schaltet zurück. Es wird dabei nichts gelöscht oder verändert.
 
-> **Du brauchst eine eigene, rechtmäßig erworbene Kopie des Spiels.** Hier gibt es kein Spiel, keine Spieldateien und keine daraus erzeugten Bilder. Unterstützt wird zurzeit die deutsche GOG-Fassung.
+> **Du brauchst eine eigene, rechtmäßig erworbene Kopie des Spiels.** Hier gibt es kein Spiel, keine Spieldateien und keine daraus erzeugten Bilder. Unterstützt werden die **deutsche und die englische GOG-Fassung**.
 
 ## Rechtliches
 - *Lands of Lore* und alle zugehörigen Namen, Marken, Bilder, Töne, Texte und Programme gehören Electronic Arts Inc. beziehungsweise den jeweiligen Rechteinhabern. Wir erheben darauf keinerlei Anspruch.
@@ -54,7 +54,7 @@ Darum bleiben sie original. Gerade diese Figuren machen das Spiel unverwechselba
 **Breitbild und Fehlerbehebungen.** Einige Grenzen des Spiels stammen aus der Zeit von 640 × 480. Der Renderer passt sie beim Start nur im Arbeitsspeicher an. Die Programmdatei des Spiels bleibt unverändert.
 
 ## Installation
-**Voraussetzung:** die deutsche GOG-Fassung von *Lands of Lore III*, installiert auf deinem PC, und etwa 30 GB freier Platz.
+**Voraussetzung:** die deutsche oder englische GOG-Fassung von *Lands of Lore III*, installiert auf deinem PC, und etwa 30 GB freier Platz.
 
 ### Windows
 1. Unter [Releases](https://github.com/meynti/lol3-hd-mod/releases/latest) nur **`LoL3-HD-Mod-Setup-….exe`** laden. Die übrigen Dateien holt das Setup selbst.
@@ -77,7 +77,10 @@ Darum bleiben sie original. Gerade diese Figuren machen das Spiel unverwechselba
 
 Du kannst jederzeit unterbrechen, danach geht es an derselben Stelle weiter. Bei Updates wird nur neu gerechnet, was sich wirklich geändert hat.
 
-**Stand der Tests:** Der komplette Bau in schneller Qualität ist unter Linux geprüft. Unter Windows wurde die Mod bisher nur mit Wine geprüft. „Beste Qualität“ ist noch nicht komplett durchgelaufen. Rückmeldungen bitte als [Issue](https://github.com/meynti/lol3-hd-mod/issues).
+**Stand der Tests:** Der komplette Bau in schneller Qualität ist unter Linux geprüft. Unter Windows wurde die Mod bisher nur mit Wine geprüft. Dort wurden die deutsche und die englische GOG-Fassung installiert und im Spiel ausprobiert. „Beste Qualität“ ist noch nicht komplett durchgelaufen. Rückmeldungen bitte als [Issue](https://github.com/meynti/lol3-hd-mod/issues).
+
+### Deutsch oder Englisch?
+Die Sprache des **Setups** und die Sprache des **Spiels** sind unabhängig voneinander. Beide Setups nehmen beide GOG-Fassungen an, und die Mod ändert weder Sprache noch Stimmen oder Texte deines Spiels. Alle Bilder, aus denen die Texturen entstehen, sind in beiden Fassungen gleich. Das englische Setup heißt `LoL3-HD-Mod-Setup-English-…`. Wer die Menüs in der anderen Sprache möchte, startet einfach das andere Setup. Spielstände der deutschen Fassung lassen sich in der englischen nicht laden, das liegt am Originalspiel.
 
 ### Was wird installiert und warum?
 Alles landet in einem eigenen Ordner deines Benutzerkontos, unter Windows `%LOCALAPPDATA%\LoL3-HD-Mod`, unter Linux `~/.local/share/LoL3-HD-Mod`. Dein Original wird nur gelesen.
