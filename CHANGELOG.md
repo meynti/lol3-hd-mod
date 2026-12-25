@@ -2,6 +2,20 @@
 
 ## Deutsch
 
+### v0.6.0
+
+- Neu: Neues Licht in allen Gebieten. Lampen, Fackeln und Laternen beleuchten Wände, Böden und Möbel wirklich, mit Tiefe, Glanz, Spiegelungen und weichen Schatten in den Ecken. Die Helligkeit bleibt wie im Original.
+- Neu: Ultrabreite Bildschirme (21:9) werden ganz ausgefüllt.
+- Neu: Die Einstellungen in LoL3HD.ini sind erklärt und geprüft. Ein falscher Wert schadet nicht, dann gilt die Vorgabe. Eine Anleitung mit Beispielen steht auf GitHub.
+- Neu: Mit „Aufloesung“ in LoL3HD.ini läuft das Spiel auf schwachen Grafikkarten schneller, das Bild bleibt im Vollbild.
+- Besser: Die Grafikoptionen im Spiel können das Bild nicht mehr verschlechtern oder den falschen Treiber wählen. Der Helligkeitsregler bleibt.
+- Behoben: Sechs Aufgaben und Läden des Originals konnten hängen bleiben, zum Beispiel Sioned, der blaue Edelstein und Victorias Laden. Die ganze Liste steht auf GitHub.
+- Behoben: Ein Absturz beim Zeigen auf bestimmte Hinweisschilder.
+- Behoben: Manche Kreaturen standen auf einem hart abgegrenzten dunklen Viereck.
+- Behoben: Feine Lücken zwischen Wänden werden wieder geschlossen.
+- Behoben: Ein Absturz beim Zurückkehren in ein schon besuchtes Gebiet.
+- Das neue Licht berechnet dein PC selbst. Du kannst es im Setup auch weglassen, es kostet Rechenzeit und Grafikleistung.
+
 ### v0.4.0
 
 - Neu: Fast 300 Mauern, Böden, Felsen, Rinden und Flächen der Portalwelten bestehen jetzt aus echten Fotoscans (CC0). Bisher waren sie nur hochgerechnet.
@@ -36,6 +50,20 @@
 - Mit F12 wechselst du im Spiel jederzeit zwischen alter und neuer Grafik.
 
 ## English
+
+### v0.6.0
+
+- New: new lighting in all areas. Lamps, torches and lanterns really light up walls, floors and furniture, with depth, shine, reflections and soft shadows in corners. The brightness stays as in the original.
+- New: ultrawide screens (21:9) are filled completely.
+- New: the settings in LoL3HD.ini are explained and checked. A wrong value does no harm, the default is used instead. A guide with examples is on GitHub.
+- New: with "Aufloesung" in LoL3HD.ini the game runs faster on weak graphics cards, the picture stays full screen.
+- Better: the graphics options in the game can no longer make the picture worse or choose the wrong driver. The brightness slider remains.
+- Fixed: six quests and shops of the original could get stuck, for example Sioned, the blue gem and Victoria's shop. The full list is on GitHub.
+- Fixed: a crash when pointing at certain signs.
+- Fixed: some creatures stood on a dark square with hard edges.
+- Fixed: fine gaps between walls are closed again.
+- Fixed: a crash when returning to an area you had already visited.
+- Your PC calculates the new lighting itself. You can also leave it out in the setup, it costs calculation time and graphics performance.
 
 ### v0.4.0
 

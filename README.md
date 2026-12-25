@@ -1,5 +1,5 @@
 # LoL3 HD Mod
-[Deutsch](README.de.md) · [Download](https://github.com/meynti/lol3-hd-mod/releases/latest) · [What's new](CHANGELOG.md)
+[Deutsch](README.de.md) · [Download](https://github.com/meynti/lol3-hd-mod/releases/latest) · [What's new](CHANGELOG.md) · [Settings](SETTINGS.md) · [Bugs fixed](BUGS.md)
 
 **Unofficial, free fan mod for the game *Lands of Lore III*** (Westwood Studios, 1999). It adds new, sharp textures, widescreen and bug fixes on modern PCs. The original game stays the original game: story, combat, puzzles, characters and saves are not changed.
 
@@ -22,11 +22,40 @@
 - **New surfaces** for walls, floors, wood, metal, stone and plants, made from free photo scans. In v0.4.0 almost 300 more, across all worlds of the game
 - **Upscaled original images** for everything unique: most paintings, weapons, signs, items
 - **Reworked effects** such as smoke, fog, lightning and ice. Some stay original because they looked worse when edited
+- **New lighting** (from v0.6.0): lamps, torches and lanterns really light up walls and floors, with depth, shine, reflections and soft shadows. The brightness stays as in the original. Can be switched off
+- **Ultrawide screens (21:9)** are filled completely
 - **Sharp detail in the distance** and smoother transitions
-- **Old bugs fixed**, including several crashes
+- **Old bugs fixed**, including several crashes and six quests and shops that could get stuck ([full list](BUGS.md), contains spoilers)
 - **Crash report** that you can read first and that is only sent when you click
 
 A great deal of manual work went into this. More than 10,000 textures across 18 areas were matched, rebuilt or upscaled, and checked. Objects with several states, such as intact, damaged and broken, were always handled together so that everything stays recognisable.
+
+## How far we have come
+Left the original textures, in the middle our new textures, right with the new lighting. Always the same place, the same view and the same resolution. **Click a picture to compare without and with lighting using a slider.**
+
+**Staircase in Gladstone Keep**
+[![Staircase in Gladstone Keep](docs/bilder/licht-treppe-paar.jpg)](https://meynti.github.io/lol3-hd-mod/#licht)
+
+**Mirror hall**
+[![Mirror hall](docs/bilder/licht-halle-paar.jpg)](https://meynti.github.io/lol3-hd-mod/#licht)
+
+**Lantern in the castle yard**
+[![Lantern in the castle yard](docs/bilder/licht-laterne-paar.jpg)](https://meynti.github.io/lol3-hd-mod/#licht)
+
+**City wall at night**
+[![City wall at night](docs/bilder/licht-stadtmauer-paar.jpg)](https://meynti.github.io/lol3-hd-mod/#licht)
+
+**Castle yard with fountain**
+[![Castle yard with fountain](docs/bilder/licht-burghof-paar.jpg)](https://meynti.github.io/lol3-hd-mod/#licht)
+
+**Room with chandelier**
+[![Room with chandelier](docs/bilder/licht-saal-paar.jpg)](https://meynti.github.io/lol3-hd-mod/#licht)
+
+**Torch in the forest**
+[![Torch in the forest](docs/bilder/licht-tannenfackel-paar.jpg)](https://meynti.github.io/lol3-hd-mod/#licht)
+
+**Dungeon wall**
+[![Dungeon wall](docs/bilder/licht-kerker-paar.jpg)](https://meynti.github.io/lol3-hd-mod/#licht)
 
 ## Before and after
 Original textures on the left, the mod on the right, both with our renderer. **Click an image to move the slider yourself.**
@@ -72,7 +101,7 @@ So they stay original. These characters are a big part of what makes the game un
 1. From [Releases](https://github.com/meynti/lol3-hd-mod/releases/latest) download only **`LoL3-HD-Mod-Setup-English-….exe`**. (The file without “English” is the same setup in German.) The setup fetches the other files itself.
 2. Run the setup. If Windows shows a warning, see [Windows warning](#windows-warning-why-it-appears-and-what-you-can-do). Administrator rights are not required.
 3. The setup finds your game, checks graphics card and disk space, and estimates the time. Then you decide whether to start.
-4. Choose best or fast quality. Your PC now computes the textures itself.
+4. Include the new lighting or leave it out, then choose best or fast quality. The setup tells you beforehand how long it takes with and without lighting. Your PC now computes the textures itself.
 5. Play using **“Play LoL3 HD Mod”** on the desktop or in the start menu.
 
 ### Linux
@@ -80,16 +109,21 @@ So they stay original. These characters are a big part of what makes the game un
 2. Wine, Gamescope and Zenity are required. Developed and tested on Kubuntu.
 3. Continue as on Windows.
 
-| | Approximately |
-|---|---|
-| Best quality, fast graphics card (RX 9070 XT) | about 8.5 to 10 hours (estimated by the setup, not yet run from start to finish) |
-| Fast quality, slightly less fine | about 35 minutes with an RX 9070 XT (complete run measured, including download of the computation software), about 2 hours without any graphics card on a 12-core processor |
-| Free disk space | 30 GB while building, about 20 GB used afterwards |
-| Download | about 0.7 GB |
+| | without new lighting | with new lighting |
+|---|---|---|
+| Fast quality, RX 9070 XT | about 38 minutes | **42 minutes** (measured, without the download) |
+| Best quality, RX 9070 XT | just under 6 hours (estimate) | just under 6 hours (estimate, the lighting adds only 4 minutes) |
+| Fast quality without any graphics card, 12-core processor | about 2 hours | about 2 hours and 5 minutes |
+| Free disk space while building | about 29 GB | 30 GB |
+| Used afterwards | about 20 GB | 22 GB |
+
+The download of about 0.8 GB comes on top. Slower PCs take longer. The setup first measures your PC and tells you the time with and without lighting before it starts.
+
+Want more speed or a different look? All switches are explained in [Settings](SETTINGS.md), with three ready-made examples.
 
 You can stop at any time and continue later from the same point. Updates only recompute what has actually changed.
 
-**Test status:** the complete build in fast quality has been tested on Linux. On Windows the mod has so far only been checked under Wine. Both the English and the German GOG edition have been installed and tried in the game there. “Best quality” has not been run from start to finish yet. Please send feedback as an [issue](https://github.com/meynti/lol3-hd-mod/issues).
+**Test status:** on Linux, the new installation (English GOG edition) and the update from v0.4.0 (German GOG edition) have run from start to finish in fast quality with the new lighting. For Windows, the computing steps and individual parts of the setup have only been checked under Wine; a complete run on a real Windows PC is still missing. “Best quality” has not been run from start to finish yet. Please send feedback as an [issue](https://github.com/meynti/lol3-hd-mod/issues).
 
 ### English or German?
 The language of the **setup** and the language of the **game** are independent. Both setups accept both GOG editions, and the mod never changes the language, voices or texts of your game. All images that the textures are made from are identical in both editions. To change the language of the menus, run the other setup. Saved games from the German edition cannot be loaded in the English one: that is how the original game works.

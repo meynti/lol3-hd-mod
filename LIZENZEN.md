@@ -11,6 +11,7 @@ Das Spiel selbst ist nicht enthalten. Nötig ist eine eigene, gekaufte Fassung (
 | Zwei Gemälde: Bronzino „Bildnis eines jungen Mannes“, Géricault „Offizier der Gardejäger“ | Metropolitan Museum of Art (Open Access); Foto von Wilfredo Rafael Rodriguez Hernandez, Wikimedia Commons | CC0 1.0 |
 | Foto der Erde, Raumsonde Galileo, 1990 (ARC-1990-AC91-2008) | NASA. Die NASA unterstützt dieses Projekt nicht. | kein Urheberrecht nach den Bildregeln der NASA, nicht CC0 |
 | Modelle zum Hochrechnen (4x-PBRify), hier im ONNX-Format | PBRify_Remix von Kim2091 | CC0 1.0 |
+| Videodekoder dav1d 1.5.5, fest im Renderer (`glide2x.dll`). Spielt nur Filme im Ordner `HDFilme` ab, die diese Fassung nicht enthält | VideoLAN und dav1d-Autoren, downloads.videolan.org | BSD-2-Clause, Text unten |
 | Wissen über die Dateiformate des Spiels | KForestland/Lands-of-lore-3-re | MIT, Text unten |
 
 Das Material heißt im Paket wie seine CC0-Quelle. Wo im Programmcode noch das Wort „fab“ steht, ist das nur ein alter interner Name für „mit neuem Material ersetzt“. Material aus dem Fab-Marktplatz ist nicht enthalten.
@@ -48,4 +49,31 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+```
+
+## dav1d
+```
+Copyright © 2018-2025, VideoLAN and dav1d authors
+All rights reserved.
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND
+ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED
+WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR
+ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES
+(INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES;
+LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND
+ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT
+(INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS
+SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ```

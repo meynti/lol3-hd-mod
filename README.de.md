@@ -1,5 +1,5 @@
 # LoL3 HD Mod
-[English](README.md) · [Download](https://github.com/meynti/lol3-hd-mod/releases/latest) · [Neuerungen](CHANGELOG.md)
+[English](README.md) · [Download](https://github.com/meynti/lol3-hd-mod/releases/latest) · [Neuerungen](CHANGELOG.md) · [Einstellungen](EINSTELLUNGEN.md) · [Behobene Fehler](FEHLER.md)
 
 **Inoffizielle, kostenlose Fan-Mod für das Spiel *Lands of Lore III*** (Westwood Studios, 1999). Sie bringt neue, scharfe Texturen, Breitbild und Fehlerbehebungen auf heutige PCs. Das Originalspiel bleibt dabei das Originalspiel: Geschichte, Kämpfe, Rätsel, Figuren und Spielstände werden nicht verändert.
 
@@ -22,11 +22,40 @@
 - **Neue Oberflächen** für Wände, Böden, Holz, Metall, Stein und Pflanzen, aus freien Fotoscans. Mit v0.4.0 kamen fast 300 weitere dazu, in allen Welten des Spiels
 - **Hochgerechnete Originalbilder** für alles, was einzigartig ist: die meisten Gemälde, Waffen, Schilder, Gegenstände
 - **Überarbeitete Effekte** wie Rauch, Nebel, Blitze und Eis. Einige bleiben original, weil sie bearbeitet schlechter aussahen
+- **Neues Licht** (ab v0.6.0): Lampen, Fackeln und Laternen beleuchten Wände und Böden wirklich, mit Tiefe, Glanz, Spiegelungen und weichen Schatten. Die Helligkeit bleibt wie im Original. Abschaltbar
+- **Ultrabreite Bildschirme (21:9)** werden ganz ausgefüllt
 - **Schärfe auch in der Ferne** und flüssigere Übergänge
-- **Alte Fehler behoben**, darunter mehrere Abstürze
+- **Alte Fehler behoben**, darunter mehrere Abstürze und sechs Aufgaben und Läden, die hängen bleiben konnten ([ganze Liste](FEHLER.md), verrät Teile der Handlung)
 - **Absturzbericht**, den du vorher lesen kannst und der nur mit deinem Klick verschickt wird
 
 In dem Projekt steckt sehr viel Handarbeit. Über 10.000 Texturen in 18 Gebieten wurden zugeordnet, neu aufgebaut oder hochgerechnet und geprüft. Dinge mit mehreren Zuständen, etwa heil, beschädigt und zerbrochen, wurden immer zusammen bearbeitet, damit alles erkennbar bleibt.
+
+## So weit sind wir gekommen
+Links die Originaltexturen, in der Mitte unsere neuen Texturen, rechts mit neuem Licht. Immer derselbe Ort, derselbe Blick und dieselbe Auflösung. **Bild anklicken: Dort vergleichst du ohne und mit Licht am Regler.**
+
+**Treppe in der Festung Gladstone**
+[![Treppe in der Festung Gladstone](docs/bilder/licht-treppe-paar.jpg)](https://meynti.github.io/lol3-hd-mod/#licht)
+
+**Spiegelnde Halle**
+[![Spiegelnde Halle](docs/bilder/licht-halle-paar.jpg)](https://meynti.github.io/lol3-hd-mod/#licht)
+
+**Laterne im Burghof**
+[![Laterne im Burghof](docs/bilder/licht-laterne-paar.jpg)](https://meynti.github.io/lol3-hd-mod/#licht)
+
+**Stadtmauer bei Nacht**
+[![Stadtmauer bei Nacht](docs/bilder/licht-stadtmauer-paar.jpg)](https://meynti.github.io/lol3-hd-mod/#licht)
+
+**Burghof mit Brunnen**
+[![Burghof mit Brunnen](docs/bilder/licht-burghof-paar.jpg)](https://meynti.github.io/lol3-hd-mod/#licht)
+
+**Raum mit Kronleuchter**
+[![Raum mit Kronleuchter](docs/bilder/licht-saal-paar.jpg)](https://meynti.github.io/lol3-hd-mod/#licht)
+
+**Fackel im Wald**
+[![Fackel im Wald](docs/bilder/licht-tannenfackel-paar.jpg)](https://meynti.github.io/lol3-hd-mod/#licht)
+
+**Wand im Kerker**
+[![Wand im Kerker](docs/bilder/licht-kerker-paar.jpg)](https://meynti.github.io/lol3-hd-mod/#licht)
 
 ## Vorher und nachher
 Links Originaltexturen, rechts die Mod, beide mit unserem Renderer. **Bild anklicken: Dort lässt sich der Regler verschieben.**
@@ -72,7 +101,7 @@ Darum bleiben sie original. Gerade diese Figuren machen das Spiel unverwechselba
 1. Unter [Releases](https://github.com/meynti/lol3-hd-mod/releases/latest) nur **`LoL3-HD-Mod-Setup-….exe`** laden. Die übrigen Dateien holt das Setup selbst.
 2. Setup starten. Falls Windows warnt, siehe [Windows-Warnung](#windows-warnung-warum-sie-kommt-und-was-du-tun-kannst). Administratorrechte sind nicht nötig.
 3. Das Setup findet dein Spiel, prüft Grafikkarte und Speicherplatz und schätzt die Dauer. Danach entscheidest du, ob es losgeht.
-4. Beste oder schnelle Qualität wählen. Dein PC berechnet die Texturen jetzt selbst.
+4. Neues Licht mitrechnen oder weglassen, dann beste oder schnelle Qualität wählen. Das Setup nennt dir vorher die Dauer mit und ohne Licht. Dein PC berechnet die Texturen jetzt selbst.
 5. Über **„LoL3 HD Mod starten“** auf dem Desktop oder im Startmenü spielen.
 
 ### Linux
@@ -80,16 +109,21 @@ Darum bleiben sie original. Gerade diese Figuren machen das Spiel unverwechselba
 2. Benötigt werden Wine, Gamescope und Zenity. Entwickelt und getestet wird unter Kubuntu.
 3. Weiter wie unter Windows.
 
-| | Ungefähr |
-|---|---|
-| Beste Qualität, starke Grafikkarte (RX 9070 XT) | etwa 8,5 bis 10 Stunden (Schätzung des Setups, noch nicht komplett durchgelaufen) |
-| Schnelle Qualität, etwas weniger fein | etwa 35 Minuten mit einer RX 9070 XT (kompletter Lauf samt Download der Rechenprogramme gemessen), etwa 2 Stunden ganz ohne Grafikkarte auf einem Prozessor mit 12 Kernen |
-| Freier Speicher | 30 GB während des Bauens, danach etwa 20 GB belegt |
-| Download | etwa 0,7 GB |
+| | ohne neues Licht | mit neuem Licht |
+|---|---|---|
+| Schnelle Qualität, RX 9070 XT | etwa 38 Minuten | **42 Minuten** (gemessen, ohne Download) |
+| Beste Qualität, RX 9070 XT | knapp 6 Stunden (Schätzung) | knapp 6 Stunden (Schätzung, das Licht macht nur 4 Minuten aus) |
+| Schnelle Qualität ganz ohne Grafikkarte, Prozessor mit 12 Kernen | etwa 2 Stunden | etwa 2 Stunden und 5 Minuten |
+| Freier Speicher beim Bauen | etwa 29 GB | 30 GB |
+| Danach belegt | etwa 20 GB | 22 GB |
+
+Dazu kommt der Download von etwa 0,8 GB. Auf langsameren PCs dauert es länger. Das Setup misst deinen PC zuerst und nennt dir die Dauer mit und ohne Licht, bevor es losgeht.
+
+Mehr Tempo oder ein anderes Bild? Alle Schalter stehen in [Einstellungen](EINSTELLUNGEN.md), mit drei fertigen Beispielen.
 
 Du kannst jederzeit unterbrechen, danach geht es an derselben Stelle weiter. Bei Updates wird nur neu gerechnet, was sich wirklich geändert hat.
 
-**Stand der Tests:** Der komplette Bau in schneller Qualität ist unter Linux geprüft. Unter Windows wurde die Mod bisher nur mit Wine geprüft. Dort wurden die deutsche und die englische GOG-Fassung installiert und im Spiel ausprobiert. „Beste Qualität“ ist noch nicht komplett durchgelaufen. Rückmeldungen bitte als [Issue](https://github.com/meynti/lol3-hd-mod/issues).
+**Stand der Tests:** Unter Linux sind die Neuinstallation (englische GOG-Fassung) und das Update von v0.4.0 (deutsche GOG-Fassung) in schneller Qualität mit neuem Licht komplett durchgelaufen. Für Windows wurden die Rechenschritte und einzelne Teile des Setups nur mit Wine geprüft, ein kompletter Durchlauf auf einem echten Windows-PC fehlt noch. „Beste Qualität“ ist noch nicht komplett durchgelaufen. Rückmeldungen bitte als [Issue](https://github.com/meynti/lol3-hd-mod/issues).
 
 ### Deutsch oder Englisch?
 Die Sprache des **Setups** und die Sprache des **Spiels** sind unabhängig voneinander. Beide Setups nehmen beide GOG-Fassungen an, und die Mod ändert weder Sprache noch Stimmen oder Texte deines Spiels. Alle Bilder, aus denen die Texturen entstehen, sind in beiden Fassungen gleich. Das englische Setup heißt `LoL3-HD-Mod-Setup-English-…`. Wer die Menüs in der anderen Sprache möchte, startet einfach das andere Setup. Spielstände der deutschen Fassung lassen sich in der englischen nicht laden, das liegt am Originalspiel.
