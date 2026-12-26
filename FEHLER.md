@@ -22,6 +22,9 @@ Die Korrekturen ändern keine Spieldateien. Abschalten: in `LoL3HD.ini` unter `[
 - Hart abgegrenzte dunkle Vierecke unter Kreaturen
 - Ein Absturz beim Zeigen auf bestimmte Hinweisschilder
 - Feine Lücken zwischen Wänden
+- Lampen flackerten so stark, dass ganze Räume blinkten, zum Beispiel in der Kanalisation
+- Ranken, Bäume und Zäune waren an manchen Stellen senkrecht abgeschnitten
+- In Wasserfällen blitzten grüne Streifen und Löcher auf
 
 ## Kein Fehler
 

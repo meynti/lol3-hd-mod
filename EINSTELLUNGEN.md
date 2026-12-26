@@ -27,11 +27,14 @@ Das Spiel zeigt rund 31 Bilder pro Sekunde, so ist es programmiert. Deine Grafik
 | `[Render] MSAA` | Kantenglättung: 0, 2, 4, 8. Wirkt nur bei `[Licht] An=0` | Mittel | `0` |
 | `[Render] Gamma` | Helligkeit in Prozent, 50 bis 300. `0` = der Regler im Spiel gilt | Nichts | `0` |
 | `[Render] Breitbild` | `0` = altes 4:3-Bild mit Rändern | Nichts | `1` |
+| `[Render] GanzeRanken` | `1` = Ranken, Bäume und Zäune werden vollständig gezeigt. `0` = wie im Original, dort fehlt am Rand manchmal ein Stück | Kaum messbar | `1` |
 | `[Texturen] Ersetzen` | `0` = Originaltexturen. Im Spiel geht das auch mit F12 | Nichts | `1` |
 | `[Texturen] SpeicherMB` | Grafikspeicher für Texturen, 256 bis 1536 | Zu klein: kurzes Stocken beim Umsehen | `1024`, bei 2-GB-Karten `512` |
 | `[Spiel] Fehlerkorrekturen` | Behebt Aufgaben, die im Original hängen bleiben können (zum Beispiel Sioned und der blaue Edelstein). `0` = wie 1999 | Nichts | `1` |
+| `[Spiel] UpdateSuche` | Beim Start auf GitHub nach einem Update sehen. `0` = nie. GitHub sieht dabei deine IP-Adresse, Angaben zum Spiel werden nicht gesendet | Start dauert wenige Sekunden länger | `1` |
 | `[Bild] LichtAnheben` | Hebt sehr dunkle Stellen an, 0.0 bis 1.0 | Nichts | `0.2`. Zu dunkel? `0.35` |
 | `[Bild] Helligkeit` | Gesamthelligkeit, 0.3 bis 3.0 | Nichts | `1.0` |
+| `[Bild] Flackern` | Flackern der Lampen in Prozent: `0` = ganz ruhig, `100` = wie im Original (dort blinken manche Räume stark) | Nichts | `20` |
 | `[Bild] Detailkontrast` | Betont feine Strukturen, 0.0 bis 1.0 | Kaum messbar | `0.2` |
 | `[Bild] LodBias` | Schärfe in der Ferne, -2.0 bis 2.0. Kleiner ist schärfer, kann aber flimmern | Kaum messbar | `-0.25` |
 

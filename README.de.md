@@ -26,6 +26,8 @@
 - **Ultrabreite Bildschirme (21:9)** werden ganz ausgefüllt
 - **Schärfe auch in der Ferne** und flüssigere Übergänge
 - **Alte Fehler behoben**, darunter mehrere Abstürze und sechs Aufgaben und Läden, die hängen bleiben konnten ([ganze Liste](FEHLER.md), verrät Teile der Handlung)
+- **Neu in v0.6.2:** Ranken, Bäume und Zäune werden vollständig gezeigt (im Original fehlte je nach Blickrichtung ein Stück, abschaltbar mit `GanzeRanken=0`), Wasserfälle ohne grüne Streifen, ruhigere Lampen (`Flackern`), und Laternenlicht scheint nicht mehr durch Bäume
+- **Update-Hinweis** (ab v0.6.2): Beim Start über das Symbol fragt die Mod bei GitHub nach, ob es eine neue Version gibt. GitHub sieht dabei deine IP-Adresse, sonst wird nichts gesendet. Abschalten mit `UpdateSuche=0` in `LoL3HD.ini`
 - **Absturzbericht**, den du vorher lesen kannst und der nur mit deinem Klick verschickt wird
 
 In dem Projekt steckt sehr viel Handarbeit. Über 10.000 Texturen in 18 Gebieten wurden zugeordnet, neu aufgebaut oder hochgerechnet und geprüft. Dinge mit mehreren Zuständen, etwa heil, beschädigt und zerbrochen, wurden immer zusammen bearbeitet, damit alles erkennbar bleibt.
@@ -111,7 +113,7 @@ Darum bleiben sie original. Gerade diese Figuren machen das Spiel unverwechselba
 
 | | ohne neues Licht | mit neuem Licht |
 |---|---|---|
-| Schnelle Qualität, RX 9070 XT | etwa 38 Minuten | **42 Minuten** (gemessen, ohne Download) |
+| Schnelle Qualität, RX 9070 XT | etwa 38 Minuten | **42 bis 47 Minuten** (gemessen, ohne Download) |
 | Beste Qualität, RX 9070 XT | knapp 6 Stunden (Schätzung) | knapp 6 Stunden (Schätzung, das Licht macht nur 4 Minuten aus) |
 | Schnelle Qualität ganz ohne Grafikkarte, Prozessor mit 12 Kernen | etwa 2 Stunden | etwa 2 Stunden und 5 Minuten |
 | Freier Speicher beim Bauen | etwa 29 GB | 30 GB |
@@ -123,7 +125,7 @@ Mehr Tempo oder ein anderes Bild? Alle Schalter stehen in [Einstellungen](EINSTE
 
 Du kannst jederzeit unterbrechen, danach geht es an derselben Stelle weiter. Bei Updates wird nur neu gerechnet, was sich wirklich geändert hat.
 
-**Stand der Tests:** Unter Linux sind die Neuinstallation (englische GOG-Fassung) und das Update von v0.4.0 (deutsche GOG-Fassung) in schneller Qualität mit neuem Licht komplett durchgelaufen. Für Windows wurden die Rechenschritte und einzelne Teile des Setups nur mit Wine geprüft, ein kompletter Durchlauf auf einem echten Windows-PC fehlt noch. „Beste Qualität“ ist noch nicht komplett durchgelaufen. Rückmeldungen bitte als [Issue](https://github.com/meynti/lol3-hd-mod/issues).
+**Stand der Tests:** Unter Linux sind die Neuinstallation (englische GOG-Fassung) und das Update von v0.6.0 (deutsche GOG-Fassung) in schneller Qualität mit neuem Licht komplett durchgelaufen. Für Windows wurden die Rechenschritte und einzelne Teile des Setups nur mit Wine geprüft, ein kompletter Durchlauf auf einem echten Windows-PC fehlt noch. „Beste Qualität“ ist noch nicht komplett durchgelaufen. Rückmeldungen bitte als [Issue](https://github.com/meynti/lol3-hd-mod/issues).
 
 ### Deutsch oder Englisch?
 Die Sprache des **Setups** und die Sprache des **Spiels** sind unabhängig voneinander. Beide Setups nehmen beide GOG-Fassungen an, und die Mod ändert weder Sprache noch Stimmen oder Texte deines Spiels. Alle Bilder, aus denen die Texturen entstehen, sind in beiden Fassungen gleich. Das englische Setup heißt `LoL3-HD-Mod-Setup-English-…`. Wer die Menüs in der anderen Sprache möchte, startet einfach das andere Setup. Spielstände der deutschen Fassung lassen sich in der englischen nicht laden, das liegt am Originalspiel.

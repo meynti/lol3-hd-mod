@@ -27,11 +27,14 @@ The game shows about 31 frames per second, that is how it was programmed. So you
 | `[Render] MSAA` | Anti-aliasing: 0, 2, 4, 8. Only works with `[Licht] An=0` | Medium | `0` |
 | `[Render] Gamma` | Brightness in percent, 50 to 300. `0` = the slider in the game is used | Nothing | `0` |
 | `[Render] Breitbild` | `0` = old 4:3 picture with borders | Nothing | `1` |
+| `[Render] GanzeRanken` | `1` = vines, trees and fences are shown completely. `0` = as in the original, where a piece at the edge is sometimes missing | Barely measurable | `1` |
 | `[Texturen] Ersetzen` | `0` = original textures. F12 does the same in the game | Nothing | `1` |
 | `[Texturen] SpeicherMB` | Graphics memory for textures, 256 to 1536 | Too small: short stutters when looking around | `1024`, on 2 GB cards `512` |
 | `[Spiel] Fehlerkorrekturen` | Fixes quests that can get stuck in the original (for example Sioned and the blue gem). `0` = as in 1999 | Nothing | `1` |
+| `[Spiel] UpdateSuche` | Look for an update on GitHub when starting. `0` = never. GitHub sees your IP address, nothing about the game is sent | Start takes a few seconds longer | `1` |
 | `[Bild] LichtAnheben` | Lifts very dark areas, 0.0 to 1.0 | Nothing | `0.2`. Too dark? `0.35` |
 | `[Bild] Helligkeit` | Overall brightness, 0.3 to 3.0 | Nothing | `1.0` |
+| `[Bild] Flackern` | Flicker of the lamps in percent: `0` = completely steady, `100` = as in the original (some rooms flash strongly there) | Nothing | `20` |
 | `[Bild] Detailkontrast` | Emphasises fine structures, 0.0 to 1.0 | Hardly measurable | `0.2` |
 | `[Bild] LodBias` | Sharpness in the distance, -2.0 to 2.0. Lower is sharper but may shimmer | Hardly measurable | `-0.25` |
 

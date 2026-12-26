@@ -22,6 +22,9 @@ The fixes do not change any game files. To switch them off, set `Fehlerkorrektur
 - Dark squares with hard edges under creatures
 - A crash when pointing at certain signs
 - Fine gaps between walls
+- Lamps flickered so strongly that whole rooms were flashing, for example in the sewers
+- Vines, trees and fences were cut off vertically in some places
+- Green streaks and holes flashed up in waterfalls
 
 ## Not a bug
 

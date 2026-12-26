@@ -26,6 +26,8 @@
 - **Ultrawide screens (21:9)** are filled completely
 - **Sharp detail in the distance** and smoother transitions
 - **Old bugs fixed**, including several crashes and six quests and shops that could get stuck ([full list](BUGS.md), contains spoilers)
+- **New in v0.6.2:** vines, trees and fences are shown completely (in the original a piece was missing depending on where you looked, switch it off with `GanzeRanken=0`), waterfalls without green streaks, calmer lamps (`Flackern`), and lantern light no longer shines through trees
+- **Update notice** (from v0.6.2): when started from the icon, the mod asks GitHub whether there is a new version. GitHub sees your IP address, nothing else is sent. Switch it off with `UpdateSuche=0` in `LoL3HD.ini`
 - **Crash report** that you can read first and that is only sent when you click
 
 A great deal of manual work went into this. More than 10,000 textures across 18 areas were matched, rebuilt or upscaled, and checked. Objects with several states, such as intact, damaged and broken, were always handled together so that everything stays recognisable.
@@ -111,7 +113,7 @@ So they stay original. These characters are a big part of what makes the game un
 
 | | without new lighting | with new lighting |
 |---|---|---|
-| Fast quality, RX 9070 XT | about 38 minutes | **42 minutes** (measured, without the download) |
+| Fast quality, RX 9070 XT | about 38 minutes | **42 to 47 minutes** (measured, without the download) |
 | Best quality, RX 9070 XT | just under 6 hours (estimate) | just under 6 hours (estimate, the lighting adds only 4 minutes) |
 | Fast quality without any graphics card, 12-core processor | about 2 hours | about 2 hours and 5 minutes |
 | Free disk space while building | about 29 GB | 30 GB |
@@ -123,7 +125,7 @@ Want more speed or a different look? All switches are explained in [Settings](SE
 
 You can stop at any time and continue later from the same point. Updates only recompute what has actually changed.
 
-**Test status:** on Linux, the new installation (English GOG edition) and the update from v0.4.0 (German GOG edition) have run from start to finish in fast quality with the new lighting. For Windows, the computing steps and individual parts of the setup have only been checked under Wine; a complete run on a real Windows PC is still missing. “Best quality” has not been run from start to finish yet. Please send feedback as an [issue](https://github.com/meynti/lol3-hd-mod/issues).
+**Test status:** on Linux, the new installation (English GOG edition) and the update from v0.6.0 (German GOG edition) have run from start to finish in fast quality with the new lighting. For Windows, the computing steps and individual parts of the setup have only been checked under Wine; a complete run on a real Windows PC is still missing. “Best quality” has not been run from start to finish yet. Please send feedback as an [issue](https://github.com/meynti/lol3-hd-mod/issues).
 
 ### English or German?
 The language of the **setup** and the language of the **game** are independent. Both setups accept both GOG editions, and the mod never changes the language, voices or texts of your game. All images that the textures are made from are identical in both editions. To change the language of the menus, run the other setup. Saved games from the German edition cannot be loaded in the English one: that is how the original game works.

@@ -2,6 +2,19 @@
 
 ## Deutsch
 
+### v0.6.2
+
+- Behoben: Ranken, Bäume, Zäune und andere durchsichtige Bilder waren an manchen Stellen senkrecht abgeschnitten, ein Stück fehlte je nach Blickrichtung. Das galt für das ganze Spiel und schon für das Original. Abschalten mit „GanzeRanken=0“ in LoL3HD.ini.
+- Behoben: In Wasserfällen blitzten grüne Streifen und Löcher auf, zum Beispiel links vom Buch im ersten Gebiet.
+- Behoben: Einige Farbkleckse an den Wänden der zerstörten Stadt waren fast verschwunden.
+- Behoben: Der Lichtschein von Laternen schien noch durch freistehende Bäume und Sträucher.
+- Neu: Beim Start über das Symbol sieht das Spiel nach, ob es ein Update gibt, und fragt „Jetzt laden“ oder „Überspringen“. Ohne Internet startet es einfach. Abschalten mit „UpdateSuche=0“ in LoL3HD.ini.
+- Behoben: Lampen flackerten so stark, dass ganze Räume blinkten, vor allem in der Kanalisation. Das gilt auch ohne neues Licht. Sie flackern jetzt sanft, einstellbar mit „Flackern“ in LoL3HD.ini.
+- Behoben: Der Lichtschein von Laternen schien durch Bäume, Ranken und Gitter hindurch und legte sich über die Leiste unten.
+- Behoben: Das neue Licht war rund um Laternen zu grell, vor allem aus der Nähe. Die Helligkeit richtet sich jetzt enger nach dem Original.
+- Behoben: Ranken und Hecken hatten am Rand abgeschnittene Blätter und lose Reste.
+- Behoben: Ein seltener Absturz beim Wechsel in ein anderes Gebiet.
+
 ### v0.6.0
 
 - Neu: Neues Licht in allen Gebieten. Lampen, Fackeln und Laternen beleuchten Wände, Böden und Möbel wirklich, mit Tiefe, Glanz, Spiegelungen und weichen Schatten in den Ecken. Die Helligkeit bleibt wie im Original.
@@ -50,6 +63,19 @@
 - Mit F12 wechselst du im Spiel jederzeit zwischen alter und neuer Grafik.
 
 ## English
+
+### v0.6.2
+
+- Fixed: vines, trees, fences and other see-through pictures were cut off vertically in some places, a piece was missing depending on where you looked. This affected the whole game and even the original. Switch it off with "GanzeRanken=0" in LoL3HD.ini.
+- Fixed: green streaks and holes flashed up in waterfalls, for example to the left of the book in the first area.
+- Fixed: some splashes of paint on the walls of the ruined city had almost disappeared.
+- Fixed: the glow of lanterns still shone through free-standing trees and bushes.
+- New: when started from the icon, the game checks for an update and asks "Download now" or "Skip". Without internet it simply starts. Switch it off with "UpdateSuche=0" in LoL3HD.ini.
+- Fixed: lamps flickered so strongly that whole rooms were flashing, above all in the sewers. This also applies without the new lighting. They now flicker gently, adjustable with "Flackern" in LoL3HD.ini.
+- Fixed: the glow of lanterns shone through trees, vines and bars and covered the toolbar at the bottom.
+- Fixed: the new lighting was too bright around lanterns, above all from close up. The brightness now follows the original more closely.
+- Fixed: vines and hedges had cut-off leaves and loose bits at their edges.
+- Fixed: a rare crash when moving to another area.
 
 ### v0.6.0
 
