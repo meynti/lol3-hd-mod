@@ -27,10 +27,14 @@ The game shows about 31 frames per second, that is how it was programmed. So you
 | `[Render] MSAA` | Anti-aliasing: 0, 2, 4, 8. Only works with `[Licht] An=0` | Medium | `0` |
 | `[Render] Gamma` | Brightness in percent, 50 to 300. `0` = the slider in the game is used | Nothing | `0` |
 | `[Render] Breitbild` | `0` = old 4:3 picture with borders | Nothing | `1` |
+| `[Render] Fenster` and `FensterGroesse` | `1` = play in a window, see [Playing in a window](#playing-in-a-window) | Smaller window = faster | `0` (fullscreen) |
+| `[Render] Sichtfeld` | Field of view in degrees across the whole picture, 60 to 88. Larger = you see more to the sides. `0` = automatic. Widescreen only. More than 88 is not possible because the game draws nothing beyond that | Nothing | `0` |
 | `[Render] GanzeRanken` | `1` = vines, trees and fences are shown completely. `0` = as in the original, where a piece at the edge is sometimes missing | Barely measurable | `1` |
 | `[Texturen] Ersetzen` | `0` = original textures. F12 does the same in the game | Nothing | `1` |
 | `[Texturen] SpeicherMB` | Graphics memory for textures, 256 to 1536 | Too small: short stutters when looking around | `1024`, on 2 GB cards `512` |
 | `[Spiel] Fehlerkorrekturen` | Fixes quests that can get stuck in the original (for example Sioned and the blue gem). `0` = as in 1999 | Nothing | `1` |
+| `[Spiel] StapelBewegen` (move stacks) | `1` = Shift + left click on a slot takes the whole stack. With a stack in your hand, the same click puts down everything that fits. Without Shift it is one at a time, as before. Unpaid goods at a merchant always move one at a time. `0` = off | Nothing | `1` |
+| `[Spiel] Untertitel` and three more | Subtitles for conversations, see [Subtitles](#subtitles) | Nothing | `0` (off) |
 | `[Spiel] UpdateSuche` | Look for an update on GitHub when starting. `0` = never. GitHub sees your IP address, nothing about the game is sent | Start takes a few seconds longer | `1` |
 | `[Bild] LichtAnheben` | Lifts very dark areas, 0.0 to 1.0 | Nothing | `0.2`. Too dark? `0.35` |
 | `[Bild] Helligkeit` | Overall brightness, 0.3 to 3.0 | Nothing | `1.0` |
@@ -48,6 +52,80 @@ RX 9070 XT, four places (1440p) and three places (Full HD). Graphics card time p
 | 3840×2160 | not measured | 9.4 ms (two places only) |
 
 The card was not running at full clock speed, it has little to do. Weaker cards take correspondingly longer, we have not measured any yet.
+
+## Subtitles
+The original has no subtitles. With the mod you can switch them on. All four lines are in `LoL3HD.ini` under `[Spiel]` (German for "game"). If they are missing (installed before v0.7.0), simply add them there yourself.
+
+| Line | What it does | Possible values | Default |
+|---|---|---|---|
+| `Untertitel` | Switches subtitles on | `1` = on, `0` = off | `0` |
+| `UntertitelGroesse` | Text size in percent | `50` to `250` | `100` |
+| `UntertitelFarbe` | Text colour | `0` = every speaker has their own colour (Copper white, Goldy green). Otherwise six digits, see below | `0` |
+| `UntertitelHintergrund` | Dark box behind the text, in percent | `0` = none, `100` = solid black | `0` |
+
+**Colours to copy:** `FFFFFF` white, `FFE000` yellow, `FFA040` orange, `80FF80` light green, `80D0FF` light blue. Any colour written as RRGGBB works, just like on web pages.
+
+Example: large yellow text on a dark box
+```ini
+[Spiel]
+Untertitel=1
+UntertitelGroesse=140
+UntertitelFarbe=FFE000
+UntertitelHintergrund=60
+```
+Good to know:
+- A line stays on screen for as long as it is spoken. Long lines are shown page by page.
+- The text comes from your own copy of the game and is in its language, English or German.
+- There are no subtitles in cutscenes, because the game does not tell when each line is spoken there.
+- **Missed something?** Right-click the spell book in the bottom bar to read the latest conversations again, even without subtitles. The check mark at the top right closes the window. This feature is from the original game, but it was missing in the English version. The mod adds it there.
+
+## Choosing your own keys and mouse buttons
+You do this inside the game, no file needed: `Esc`, then the options menu, then the keyboard settings.
+
+1. Scroll with the arrows on the left or with `Page Up` / `Page Down`, for example to the entries for using a belt pouch slot or casting a spell.
+2. Click into the **primary** or **alternate** key column. The game asks for a new key.
+3. Press the key you want. Done, the game saves it by itself.
+
+New compared to the original:
+- **Combinations** with `Ctrl`, `Shift` and `Alt`, for example `Ctrl+1`. Hold the modifier and press the key.
+- **Side buttons of the mouse** (`Mouse4`, `Mouse5`) and the **mouse wheel** (`WheelUp`, `WheelDn`).
+
+Example that keeps everything close to WASD: leave `1` to `5` on the spells and give the five item slots `Ctrl+1` to `Ctrl+5` as alternate keys. The old keys `6` to `0` keep working.
+
+Good to know:
+- If a key is already taken, the game tells you what it was used for and moves it.
+- `Delete` clears a key. `Ctrl+R` resets all keys to the defaults.
+- On the map the mouse wheel always zooms the map, whatever it is bound to.
+- Without a combination of your own everything works as in the original: holding `Ctrl` and pressing the key of an item slot swaps the item with your hand.
+
+## Playing in a window
+The game normally runs in fullscreen. For a window there are two lines in `LoL3HD.ini` under `[Render]`:
+
+```ini
+Fenster=1
+FensterGroesse=1280x720
+```
+
+- `Fenster` (window): `1` = window, `0` = fullscreen.
+- `FensterGroesse` (window size): size of the picture, width x height. Empty = three quarters of the screen. The shape matters: `1024x768` shows the game in 4:3, `1280x720` in 16:9, `1720x720` in 21:9.
+
+Good to know:
+- While you play, the mouse stays inside the window. **Alt+Tab** frees it. Go back with Alt+Tab or by clicking the picture; that click does nothing in the game.
+- On Windows you can drag the border to resize, move, maximize and minimize the window. The shape of the picture stays the same.
+- On Windows the X button opens the main menu, so you can save first.
+- On Linux the game keeps running while you use another program. Open the main menu (Esc) first if enemies are near.
+
+## Bug fixes only
+You want to keep the look of 1999 and only have the bugs fixed? The setup asks at the beginning. With "bug fixes only" nothing is downloaded and nothing is calculated. You can add the HD graphics at any time: just run the setup again.
+
+## If the graphics driver crashes
+On some graphics cards, so far reported on NVIDIA, the driver can crash with the new lighting. From v0.7.0 this part is built more simply. If it still happens, the mod helps itself:
+
+1. At the next start, **reflections** and **corner shadows** stay off. The rest of the new lighting stays on.
+2. The mod remembers this in the file `Grafik-Rueckfall.txt` in the install folder. It does not change your `LoL3HD.ini`.
+3. **To try again:** delete `Grafik-Rueckfall.txt` and start the game. After a graphics driver update the mod tries again by itself.
+
+If it keeps crashing, set `An=0` under `[Licht]`. Please send us the crash report then, it helps a lot.
 
 ## Three ready-made examples
 Change only these lines and leave everything else as it is.

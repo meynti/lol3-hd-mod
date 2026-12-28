@@ -25,6 +25,11 @@ The fixes do not change any game files. To switch them off, set `Fehlerkorrektur
 - Lamps flickered so strongly that whole rooms were flashing, for example in the sewers
 - Vines, trees and fences were cut off vertically in some places
 - Green streaks and holes flashed up in waterfalls
+- Some textures were shifted or had blue holes, depending on which way you had come
+- Doors had a gap you could see through, horizontal wall joints showed blue streaks
+- Walls changed their look and stained glass its colour while walking
+- New lighting on houses and doors suddenly switched on as you came closer
+- The window with the latest conversations (right click on the spell book) was torn apart in widescreen and did not open in the English version
 
 ## Not a bug
 

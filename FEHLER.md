@@ -25,6 +25,11 @@ Die Korrekturen ändern keine Spieldateien. Abschalten: in `LoL3HD.ini` unter `[
 - Lampen flackerten so stark, dass ganze Räume blinkten, zum Beispiel in der Kanalisation
 - Ranken, Bäume und Zäune waren an manchen Stellen senkrecht abgeschnitten
 - In Wasserfällen blitzten grüne Streifen und Löcher auf
+- Manche Texturen waren verrutscht oder hatten blaue Löcher, je nachdem, welchen Weg man vorher gegangen war
+- Türen hatten einen Spalt zum Hindurchsehen, waagerechte Wandfugen zeigten blaue Streifen
+- Wände änderten beim Laufen ihr Aussehen, bunte Fenster ihre Farbe
+- Neues Licht an Häusern und Türen sprang beim Näherkommen plötzlich an
+- Das Fenster mit den letzten Gesprächen (Rechtsklick auf das Zauberbuch) war im Breitbild zerrissen und ging in der englischen Fassung nicht auf
 
 ## Kein Fehler
 

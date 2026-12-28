@@ -2,6 +2,31 @@
 
 ## Deutsch
 
+### v0.7.0
+
+- Neu: Untertitel für Gespräche im Spiel, mit einstellbarer Größe, Farbe und Hintergrund. Einschalten mit „Untertitel=1“ in LoL3HD.ini. Zwischenfilme haben keine.
+- Neu: Fenstermodus, einschalten mit „Fenster=1“ in LoL3HD.ini. Vollbild bleibt die Vorgabe.
+- Neu: Im Spielmenü unter „Tastenzuweisung“ gehen jetzt auch Kombinationen mit Strg, Alt und Umschalt, die Maustasten 4 und 5 und das Mausrad.
+- Neu: Umschalt + Linksklick nimmt oder legt einen ganzen Stapel. Abschalten mit „StapelBewegen=0“ in LoL3HD.ini.
+- Neu: Das Sichtfeld im Breitbild lässt sich mit „Sichtfeld“ in LoL3HD.ini einstellen, 60 bis 88 Grad.
+- Neu: Das Setup bietet „Nur Fehlerkorrekturen“ an. Das Bild bleibt dann wie im Original, und es wird nichts hochgerechnet.
+- Behoben: Das Fenster hinter dem Rechtsklick aufs Zauberbuch war im Breitbild zerrissen. In der englischen Fassung öffnete es sich gar nicht.
+- Behoben: Das neue Licht an Häusern und Türen sprang beim Näherkommen plötzlich an, zum Beispiel in Gladstone. Jetzt ist es schon aus der Ferne da.
+- Behoben: Auf sehr breiten Bildschirmen zeigte die Karte die Werkzeuge am Rand doppelt.
+- Sicherer: Wird ein Update unterbrochen, auch mehrmals, ist danach wieder die alte Fassung vollständig da. Updates ohne gültige Signatur werden nur noch abgelehnt.
+- Sicherer: Reicht die Grafikkarte für eine Einstellung nicht aus, wählt das Spiel selbst eine sparsamere.
+- Sicherer: Spiegelung und Eckenschatten sind für NVIDIA-Treiber einfacher aufgebaut. Stürzt der Grafiktreiber trotzdem ab, lässt das Spiel beide beim nächsten Start von selbst aus.
+
+### v0.6.3
+
+- Behoben: Wände veränderten beim Laufen ihr Aussehen, mal glatt, mal rau. Das neue Licht war in manchen Bildern falsch ausgerichtet.
+- Behoben: Neue Flächen blitzten beim ersten Anblick kurz weiß auf, zum Beispiel das Rinnsal in der Kanalisation.
+- Behoben: Bunte Fenster wechselten beim Laufen ihre Farbe.
+- Behoben: Manche Texturen waren verrutscht oder hatten blaue Löcher, je nachdem, welchen Weg man vorher gegangen war, zum Beispiel am großen Eisengitter. Dieser Fehler steckt schon im Original.
+- Behoben: Türen hatten einen Spalt, durch den man hindurchsehen konnte.
+- Behoben: Blaue Streifen in waagerechten Wandfugen, zum Beispiel in der Schankstube.
+- Behoben: Die Zeichen laufender Zauber wanderten beim Öffnen des Inventars. Sie bleiben jetzt am linken Rand.
+
 ### v0.6.2
 
 - Behoben: Ranken, Bäume, Zäune und andere durchsichtige Bilder waren an manchen Stellen senkrecht abgeschnitten, ein Stück fehlte je nach Blickrichtung. Das galt für das ganze Spiel und schon für das Original. Abschalten mit „GanzeRanken=0“ in LoL3HD.ini.
@@ -63,6 +88,31 @@
 - Mit F12 wechselst du im Spiel jederzeit zwischen alter und neuer Grafik.
 
 ## English
+
+### v0.7.0
+
+- New: subtitles for conversations in the game, with adjustable size, colour and background. Switch them on with "Untertitel=1" in LoL3HD.ini. Cutscenes have none.
+- New: window mode, switch it on with "Fenster=1" in LoL3HD.ini. Full screen remains the default.
+- New: the key settings in the game menu now also accept combinations with Ctrl, Alt and Shift, mouse buttons 4 and 5 and the mouse wheel.
+- New: Shift + left click takes or places a whole stack. Switch it off with "StapelBewegen=0" in LoL3HD.ini.
+- New: the field of view in widescreen can be set with "Sichtfeld" in LoL3HD.ini, 60 to 88 degrees.
+- New: the setup offers "Bug fixes only". The picture then stays as in the original and nothing is upscaled.
+- Fixed: the window behind a right click on the spell book was torn apart in widescreen. In the English version it did not open at all.
+- Fixed: the new lighting on houses and doors suddenly switched on as you came closer, for example in Gladstone. It is now there from a distance.
+- Fixed: on very wide screens the map showed the tools at the edge twice.
+- Safer: if an update is interrupted, even several times, the old version is completely restored afterwards. Updates without a valid signature are now simply refused.
+- Safer: if the graphics card cannot handle a setting, the game picks a lighter one by itself.
+- Safer: reflections and corner shadows are built more simply for NVIDIA drivers. If the graphics driver still crashes, the game leaves both off at the next start by itself.
+
+### v0.6.3
+
+- Fixed: walls changed their look while walking, sometimes smooth, sometimes rough. The new lighting was misaligned in some frames.
+- Fixed: new surfaces briefly flashed white when first seen, for example the trickle of water in the sewers.
+- Fixed: stained glass windows changed their colour while walking.
+- Fixed: some textures were shifted or had blue holes, depending on which way you had come, for example at the large iron gate. This bug is already in the original.
+- Fixed: doors had a gap you could see through.
+- Fixed: blue streaks in horizontal wall joints, for example in the tavern.
+- Fixed: the symbols of active spells moved when the inventory was opened. They now stay at the left edge.
 
 ### v0.6.2
 

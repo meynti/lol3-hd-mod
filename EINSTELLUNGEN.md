@@ -27,10 +27,14 @@ Das Spiel zeigt rund 31 Bilder pro Sekunde, so ist es programmiert. Deine Grafik
 | `[Render] MSAA` | Kantenglättung: 0, 2, 4, 8. Wirkt nur bei `[Licht] An=0` | Mittel | `0` |
 | `[Render] Gamma` | Helligkeit in Prozent, 50 bis 300. `0` = der Regler im Spiel gilt | Nichts | `0` |
 | `[Render] Breitbild` | `0` = altes 4:3-Bild mit Rändern | Nichts | `1` |
+| `[Render] Fenster` und `FensterGroesse` | `1` = im Fenster spielen, siehe [Im Fenster spielen](#im-fenster-spielen) | Kleineres Fenster = schneller | `0` (Vollbild) |
+| `[Render] Sichtfeld` | Blickwinkel in Grad über die ganze Bildbreite, 60 bis 88. Größer = du siehst mehr zur Seite. `0` = automatisch. Wirkt nur bei Breitbild. Mehr als 88 geht nicht, weil das Spiel dahinter nichts mehr zeichnet | Nichts | `0` |
 | `[Render] GanzeRanken` | `1` = Ranken, Bäume und Zäune werden vollständig gezeigt. `0` = wie im Original, dort fehlt am Rand manchmal ein Stück | Kaum messbar | `1` |
 | `[Texturen] Ersetzen` | `0` = Originaltexturen. Im Spiel geht das auch mit F12 | Nichts | `1` |
 | `[Texturen] SpeicherMB` | Grafikspeicher für Texturen, 256 bis 1536 | Zu klein: kurzes Stocken beim Umsehen | `1024`, bei 2-GB-Karten `512` |
 | `[Spiel] Fehlerkorrekturen` | Behebt Aufgaben, die im Original hängen bleiben können (zum Beispiel Sioned und der blaue Edelstein). `0` = wie 1999 | Nichts | `1` |
+| `[Spiel] StapelBewegen` | `1` = Umschalt + Linksklick auf ein Fach nimmt den ganzen Stapel in die Hand. Mit einem Stapel in der Hand legt derselbe Klick alles ab, was hineinpasst. Ohne Umschalt geht es Stück für Stück wie bisher. Noch nicht bezahlte Ware beim Händler bleibt immer einzeln. `0` = aus | Nichts | `1` |
+| `[Spiel] Untertitel` und drei weitere | Untertitel bei Gesprächen, siehe [Untertitel](#untertitel) | Nichts | `0` (aus) |
 | `[Spiel] UpdateSuche` | Beim Start auf GitHub nach einem Update sehen. `0` = nie. GitHub sieht dabei deine IP-Adresse, Angaben zum Spiel werden nicht gesendet | Start dauert wenige Sekunden länger | `1` |
 | `[Bild] LichtAnheben` | Hebt sehr dunkle Stellen an, 0.0 bis 1.0 | Nichts | `0.2`. Zu dunkel? `0.35` |
 | `[Bild] Helligkeit` | Gesamthelligkeit, 0.3 bis 3.0 | Nichts | `1.0` |
@@ -48,6 +52,80 @@ RX 9070 XT, je vier (1440p) und drei (Full HD) Orte. Zeit der Grafikkarte je Bil
 | 3840×2160 | nicht gemessen | 9,4 ms (nur zwei Orte) |
 
 Die Karte lief dabei nicht mit vollem Takt, sie langweilt sich. Schwächere Karten brauchen entsprechend länger, dort haben wir noch nicht gemessen.
+
+## Untertitel
+Das Original hat keine Untertitel. Mit der Mod kannst du sie einschalten. Alle vier Zeilen stehen in der `LoL3HD.ini` unter `[Spiel]`. Fehlen sie bei dir (Installation vor v0.7.0), trage sie dort einfach selbst ein.
+
+| Zeile | Was sie tut | Mögliche Werte | Vorgabe |
+|---|---|---|---|
+| `Untertitel` | Schaltet die Untertitel ein | `1` = an, `0` = aus | `0` |
+| `UntertitelGroesse` | Größe der Schrift in Prozent | `50` bis `250` | `100` |
+| `UntertitelFarbe` | Farbe der Schrift | `0` = jeder Sprecher hat seine Farbe (Copper weiß, Goldy grün). Sonst sechs Stellen, siehe unten | `0` |
+| `UntertitelHintergrund` | Dunkler Kasten hinter der Schrift, in Prozent | `0` = keiner, `100` = ganz schwarz | `0` |
+
+**Farben zum Abschreiben:** `FFFFFF` weiß, `FFE000` gelb, `FFA040` orange, `80FF80` hellgrün, `80D0FF` hellblau. Es gehen alle Farben in der Schreibweise RRGGBB, wie auf Webseiten.
+
+Beispiel: große gelbe Schrift auf dunklem Kasten
+```ini
+[Spiel]
+Untertitel=1
+UntertitelGroesse=140
+UntertitelFarbe=FFE000
+UntertitelHintergrund=60
+```
+Gut zu wissen:
+- Ein Satz bleibt so lange stehen, wie er gesprochen wird. Lange Sätze werden seitenweise weitergeblättert.
+- Der Text kommt aus deinem eigenen Spiel und hat dessen Sprache, Deutsch oder Englisch.
+- In Zwischenfilmen gibt es keine Untertitel, weil das Spiel dort nicht verrät, wann welcher Satz kommt.
+- **Etwas überhört?** Ein Rechtsklick auf das Zauberbuch in der unteren Leiste öffnet die letzten Gespräche zum Nachlesen, auch ohne Untertitel. Das Häkchen oben rechts schließt das Fenster. Diese Funktion stammt aus dem Original, fehlte aber in der englischen Fassung. Die Mod rüstet sie dort nach.
+
+## Tasten und Maus frei belegen
+Das geht direkt im Spiel, ohne Datei: `Esc`, dann **Optionen**, dann **Tastatureinstellungen**.
+
+1. Mit den Pfeilen links oder den Tasten `Bild auf` / `Bild ab` blättern, zum Beispiel bis „Position 1 im Beutel benutzen“ oder „Zauber 1 einsetzen“.
+2. In die Spalte **Primärtaste** oder **Alternativtaste** klicken. Unten steht „Neue Taste eingeben“.
+3. Die gewünschte Taste drücken. Fertig, das Spiel speichert sie selbst.
+
+Neu gegenüber dem Original:
+- **Kombinationen** mit `Strg`, `Umschalt` und `Alt`, zum Beispiel `Strg+1`. Dafür die Zusatztaste halten und die Taste drücken.
+- **Seitentasten der Maus** (`Maus 4`, `Maus 5`) und das **Mausrad** (`Rad hoch`, `Rad runter`).
+
+Beispiel, alles nahe WASD: Die Tasten `1` bis `5` bleiben bei den Zaubern, und die fünf Positionen im Beutel bekommen als Alternativtaste `Strg+1` bis `Strg+5`. Die alten Tasten `6` bis `0` gelten weiter.
+
+Gut zu wissen:
+- Ist eine Taste schon vergeben, zeigt das Spiel an, wofür, und verschiebt sie.
+- `Entf` löscht eine Belegung. `Strg+R` setzt alle Tasten auf die Vorgabe zurück.
+- Auf der Karte vergrößert und verkleinert das Mausrad weiterhin die Karte, egal wie es belegt ist.
+- Ohne eigene Kombination bleibt alles wie im Original: `Strg` halten und die Taste eines Beutelfachs drücken tauscht den Gegenstand mit der Hand.
+
+## Im Fenster spielen
+Normal läuft das Spiel im Vollbild. Für ein Fenster stehen in `LoL3HD.ini` unter `[Render]` zwei Zeilen:
+
+```ini
+Fenster=1
+FensterGroesse=1280x720
+```
+
+- `Fenster`: `1` = Fenster, `0` = Vollbild.
+- `FensterGroesse`: Größe des Bildes, Breite x Höhe. Leer = drei Viertel des Bildschirms. Die Form zählt mit: `1024x768` zeigt das Spiel in 4:3, `1280x720` in 16:9, `1720x720` in 21:9.
+
+Gut zu wissen:
+- Beim Spielen bleibt die Maus im Fenster. **Alt+Tab** gibt sie frei. Zurück geht es mit Alt+Tab oder einem Klick ins Bild; dieser Klick löst im Spiel nichts aus.
+- Unter Windows kannst du das Fenster am Rand größer ziehen, verschieben, maximieren und minimieren. Die Form des Bildes bleibt dabei gleich.
+- Das X am Fenster öffnet unter Windows das Hauptmenü. So kannst du vorher speichern.
+- Unter Linux läuft das Spiel weiter, während du in einem anderen Programm bist. Öffne vorher das Hauptmenü (Esc), wenn gerade Gegner in der Nähe sind.
+
+## Nur Fehlerkorrekturen
+Du möchtest das Bild von 1999 behalten und nur die behobenen Fehler haben? Das Setup fragt am Anfang danach. Bei „Nur Fehlerkorrekturen“ wird nichts geladen und nichts berechnet. Die HD-Grafik lässt sich jederzeit nachrüsten: Setup noch einmal starten.
+
+## Wenn der Grafiktreiber abstürzt
+Auf manchen Grafikkarten, bisher gemeldet bei NVIDIA, kann der Treiber beim neuen Licht abstürzen. Ab v0.7.0 ist dieser Teil einfacher aufgebaut. Passiert es trotzdem, hilft sich die Mod selbst:
+
+1. Beim nächsten Start bleiben **Spiegelung** und **Eckenschatten** aus. Das übrige neue Licht bleibt an.
+2. Die Mod merkt sich das in der Datei `Grafik-Rueckfall.txt` im Installationsordner. Deine `LoL3HD.ini` ändert sie nicht.
+3. **Noch einmal versuchen:** Datei `Grafik-Rueckfall.txt` löschen und das Spiel starten. Nach einem neuen Grafiktreiber probiert die Mod es von selbst wieder.
+
+Stürzt es weiter ab, setze unter `[Licht]` den Wert `An=0`. Schick uns dann bitte den Absturzbericht, das hilft sehr.
 
 ## Drei fertige Beispiele
 Nur diese Zeilen ändern, alles andere stehen lassen.

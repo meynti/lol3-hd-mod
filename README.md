@@ -26,6 +26,17 @@
 - **Ultrawide screens (21:9)** are filled completely
 - **Sharp detail in the distance** and smoother transitions
 - **Old bugs fixed**, including several crashes and six quests and shops that could get stuck ([full list](BUGS.md), contains spoilers)
+- **New in v0.7.0:** optional subtitles for conversations, with your own size, colour and background. They appear in the language of your game, English or German. How to: [Subtitles](SETTINGS.md#subtitles).
+
+  ![Subtitles in the English edition](docs/bilder/subtitles.jpg)
+- **New in v0.7.0:** right-click the spell book to read the latest conversations again, now also in the English version and displayed properly in widescreen.
+- **New in v0.7.0:** the setup offers "bug fixes only": the look of 1999, no download, no calculating. HD can be added later.
+- **New in v0.7.0:** adjustable field of view (`Sichtfeld`, 60 to 88 degrees), see [Settings](SETTINGS.md).
+- **New in v0.7.0:** Shift + left click moves whole stacks in your inventory.
+- **New in v0.7.0:** window mode, if you prefer it to fullscreen. How to: [Playing in a window](SETTINGS.md#playing-in-a-window).
+- **New in v0.7.0:** more freedom for your keys, right in the game menu: combinations like `Ctrl+1`, side buttons of the mouse and the mouse wheel. How to: [Keys and mouse](SETTINGS.md#choosing-your-own-keys-and-mouse-buttons).
+- **New in v0.7.0:** the new lighting on houses and doors no longer switches on suddenly as you come closer. Also fixed: walls that changed their look while walking, shifted textures, gaps at doors and stained glass that changed colour. More in the [full list](CHANGELOG.md).
+- **New in v0.7.0, for NVIDIA:** reflections and corner shadows are built more simply, because one player's driver crashed on them. If it still happens, the mod switches both off by itself at the next start: [If the graphics driver crashes](SETTINGS.md#if-the-graphics-driver-crashes). We have no NVIDIA card ourselves, so feedback is very welcome.
 - **New in v0.6.2:** vines, trees and fences are shown completely (in the original a piece was missing depending on where you looked, switch it off with `GanzeRanken=0`), waterfalls without green streaks, calmer lamps (`Flackern`), and lantern light no longer shines through trees
 - **Update notice** (from v0.6.2): when started from the icon, the mod asks GitHub whether there is a new version. GitHub sees your IP address, nothing else is sent. Switch it off with `UpdateSuche=0` in `LoL3HD.ini`
 - **Crash report** that you can read first and that is only sent when you click
@@ -103,7 +114,7 @@ So they stay original. These characters are a big part of what makes the game un
 1. From [Releases](https://github.com/meynti/lol3-hd-mod/releases/latest) download only **`LoL3-HD-Mod-Setup-English-….exe`**. (The file without “English” is the same setup in German.) The setup fetches the other files itself.
 2. Run the setup. If Windows shows a warning, see [Windows warning](#windows-warning-why-it-appears-and-what-you-can-do). Administrator rights are not required.
 3. The setup finds your game, checks graphics card and disk space, and estimates the time. Then you decide whether to start.
-4. Include the new lighting or leave it out, then choose best or fast quality. The setup tells you beforehand how long it takes with and without lighting. Your PC now computes the textures itself.
+4. Choose “HD graphics” or [“Bug fixes only”](SETTINGS.md#bug-fixes-only). For HD graphics: include the new lighting or leave it out, then choose best or fast quality. The setup tells you beforehand how long it takes with and without lighting. Your PC now computes the textures itself.
 5. Play using **“Play LoL3 HD Mod”** on the desktop or in the start menu.
 
 ### Linux
@@ -125,7 +136,7 @@ Want more speed or a different look? All switches are explained in [Settings](SE
 
 You can stop at any time and continue later from the same point. Updates only recompute what has actually changed.
 
-**Test status:** on Linux, the new installation (English GOG edition) and the update from v0.6.0 (German GOG edition) have run from start to finish in fast quality with the new lighting. For Windows, the computing steps and individual parts of the setup have only been checked under Wine; a complete run on a real Windows PC is still missing. “Best quality” has not been run from start to finish yet. Please send feedback as an [issue](https://github.com/meynti/lol3-hd-mod/issues).
+**Test status:** on Linux, the update from v0.6.2 to v0.7.0 (German GOG edition) has run from start to finish in fast quality with the new lighting, and the game started afterwards. A new installation of the English edition last ran completely with v0.6.2. For Windows, individual parts of the setup have only been checked under Wine; a complete run on a real Windows PC is still missing. We could not test v0.7.0 on NVIDIA or Intel graphics. “Best quality” has not been run from start to finish yet. Please send feedback as an [issue](https://github.com/meynti/lol3-hd-mod/issues).
 
 ### English or German?
 The language of the **setup** and the language of the **game** are independent. Both setups accept both GOG editions, and the mod never changes the language, voices or texts of your game. All images that the textures are made from are identical in both editions. To change the language of the menus, run the other setup. Saved games from the German edition cannot be loaded in the English one: that is how the original game works.

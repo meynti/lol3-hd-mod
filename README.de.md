@@ -26,6 +26,17 @@
 - **Ultrabreite Bildschirme (21:9)** werden ganz ausgefüllt
 - **Schärfe auch in der Ferne** und flüssigere Übergänge
 - **Alte Fehler behoben**, darunter mehrere Abstürze und sechs Aufgaben und Läden, die hängen bleiben konnten ([ganze Liste](FEHLER.md), verrät Teile der Handlung)
+- **Neu in v0.7.0:** Untertitel für Gespräche, einschaltbar, mit eigener Größe, Farbe und Hintergrund. Sie erscheinen in der Sprache deines Spiels, Deutsch oder Englisch. So geht es: [Untertitel](EINSTELLUNGEN.md#untertitel).
+
+  ![Untertitel im Spiel](docs/bilder/untertitel.jpg)
+- **Neu in v0.7.0:** Rechtsklick auf das Zauberbuch zeigt die letzten Gespräche zum Nachlesen, jetzt auch in der englischen Fassung und richtig im Breitbild.
+- **Neu in v0.7.0:** Das Setup bietet „Nur Fehlerkorrekturen“ an: Bild wie 1999, ohne Download und ohne Rechnen. HD lässt sich später nachrüsten.
+- **Neu in v0.7.0:** Blickwinkel einstellbar (`Sichtfeld`, 60 bis 88 Grad), siehe [Einstellungen](EINSTELLUNGEN.md).
+- **Neu in v0.7.0:** Umschalt + Linksklick bewegt ganze Stapel im Gepäck.
+- **Neu in v0.7.0:** Fenstermodus, auf Wunsch statt Vollbild. So geht es: [Im Fenster spielen](EINSTELLUNGEN.md#im-fenster-spielen).
+- **Neu in v0.7.0:** Tasten freier belegen, direkt im Menü des Spiels: Kombinationen wie `Strg+1`, Seitentasten der Maus und Mausrad. So geht es: [Tasten und Maus](EINSTELLUNGEN.md#tasten-und-maus-frei-belegen).
+- **Neu in v0.7.0:** Neues Licht an Häusern und Türen springt beim Näherkommen nicht mehr plötzlich an. Außerdem behoben: Wände, die beim Laufen ihr Aussehen änderten, verrutschte Texturen, Spalten an Türen und wechselnde Farben bei bunten Fenstern. Mehr in der [ganzen Liste](CHANGELOG.md).
+- **Neu in v0.7.0, für NVIDIA:** Spiegelungen und Eckenschatten sind einfacher aufgebaut, weil der Treiber eines Spielers daran abstürzte. Passiert es trotzdem, schaltet die Mod beide beim nächsten Start selbst ab: [Wenn der Grafiktreiber abstürzt](EINSTELLUNGEN.md#wenn-der-grafiktreiber-abstürzt). Wir haben selbst keine NVIDIA-Karte und freuen uns über Rückmeldungen.
 - **Neu in v0.6.2:** Ranken, Bäume und Zäune werden vollständig gezeigt (im Original fehlte je nach Blickrichtung ein Stück, abschaltbar mit `GanzeRanken=0`), Wasserfälle ohne grüne Streifen, ruhigere Lampen (`Flackern`), und Laternenlicht scheint nicht mehr durch Bäume
 - **Update-Hinweis** (ab v0.6.2): Beim Start über das Symbol fragt die Mod bei GitHub nach, ob es eine neue Version gibt. GitHub sieht dabei deine IP-Adresse, sonst wird nichts gesendet. Abschalten mit `UpdateSuche=0` in `LoL3HD.ini`
 - **Absturzbericht**, den du vorher lesen kannst und der nur mit deinem Klick verschickt wird
@@ -103,7 +114,7 @@ Darum bleiben sie original. Gerade diese Figuren machen das Spiel unverwechselba
 1. Unter [Releases](https://github.com/meynti/lol3-hd-mod/releases/latest) nur **`LoL3-HD-Mod-Setup-….exe`** laden. Die übrigen Dateien holt das Setup selbst.
 2. Setup starten. Falls Windows warnt, siehe [Windows-Warnung](#windows-warnung-warum-sie-kommt-und-was-du-tun-kannst). Administratorrechte sind nicht nötig.
 3. Das Setup findet dein Spiel, prüft Grafikkarte und Speicherplatz und schätzt die Dauer. Danach entscheidest du, ob es losgeht.
-4. Neues Licht mitrechnen oder weglassen, dann beste oder schnelle Qualität wählen. Das Setup nennt dir vorher die Dauer mit und ohne Licht. Dein PC berechnet die Texturen jetzt selbst.
+4. „HD-Grafik“ oder [„Nur Fehlerkorrekturen“](EINSTELLUNGEN.md#nur-fehlerkorrekturen) wählen. Bei HD-Grafik: Neues Licht mitrechnen oder weglassen, dann beste oder schnelle Qualität wählen. Das Setup nennt dir vorher die Dauer mit und ohne Licht. Dein PC berechnet die Texturen jetzt selbst.
 5. Über **„LoL3 HD Mod starten“** auf dem Desktop oder im Startmenü spielen.
 
 ### Linux
@@ -125,7 +136,7 @@ Mehr Tempo oder ein anderes Bild? Alle Schalter stehen in [Einstellungen](EINSTE
 
 Du kannst jederzeit unterbrechen, danach geht es an derselben Stelle weiter. Bei Updates wird nur neu gerechnet, was sich wirklich geändert hat.
 
-**Stand der Tests:** Unter Linux sind die Neuinstallation (englische GOG-Fassung) und das Update von v0.6.0 (deutsche GOG-Fassung) in schneller Qualität mit neuem Licht komplett durchgelaufen. Für Windows wurden die Rechenschritte und einzelne Teile des Setups nur mit Wine geprüft, ein kompletter Durchlauf auf einem echten Windows-PC fehlt noch. „Beste Qualität“ ist noch nicht komplett durchgelaufen. Rückmeldungen bitte als [Issue](https://github.com/meynti/lol3-hd-mod/issues).
+**Stand der Tests:** Unter Linux ist mit v0.7.0 das Update von v0.6.2 (deutsche GOG-Fassung) in schneller Qualität mit neuem Licht komplett durchgelaufen, danach startete das Spiel. Eine Neuinstallation der englischen Fassung lief zuletzt mit v0.6.2 komplett durch. Für Windows wurden einzelne Teile des Setups nur mit Wine geprüft, ein kompletter Durchlauf auf einem echten Windows-PC fehlt noch. Auf NVIDIA- und Intel-Grafik konnten wir v0.7.0 nicht testen. „Beste Qualität“ ist noch nicht komplett durchgelaufen. Rückmeldungen bitte als [Issue](https://github.com/meynti/lol3-hd-mod/issues).
 
 ### Deutsch oder Englisch?
 Die Sprache des **Setups** und die Sprache des **Spiels** sind unabhängig voneinander. Beide Setups nehmen beide GOG-Fassungen an, und die Mod ändert weder Sprache noch Stimmen oder Texte deines Spiels. Alle Bilder, aus denen die Texturen entstehen, sind in beiden Fassungen gleich. Das englische Setup heißt `LoL3-HD-Mod-Setup-English-…`. Wer die Menüs in der anderen Sprache möchte, startet einfach das andere Setup. Spielstände der deutschen Fassung lassen sich in der englischen nicht laden, das liegt am Originalspiel.
