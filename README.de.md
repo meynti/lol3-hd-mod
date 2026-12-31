@@ -12,7 +12,7 @@
 - *Lands of Lore* und alle zugehörigen Namen, Marken, Bilder, Töne, Texte und Programme gehören Electronic Arts Inc. beziehungsweise den jeweiligen Rechteinhabern. Wir erheben darauf keinerlei Anspruch.
 - Dieses Projekt ist **inoffiziell**. Der Name des Spiels wird nur genannt, um zu sagen, wofür die Mod gedacht ist. Es steht in keiner Verbindung zu Electronic Arts, Westwood Studios oder GOG und wird von ihnen weder unterstützt noch gebilligt.
 - Es ist **nicht kommerziell**: kein Verkauf, keine Werbung, keine Spenden.
-- Der Download enthält nur eigenen Code, frei nutzbares CC0-Material und die unten genannten freien Komponenten. Er enthält **keine** Spieldateien, keinen Programmcode des Spiels und keine Texturen aus kostenpflichtigen Sammlungen.
+- Der Download enthält nur eigenen Code, selbst gemalte Seiten für das Hauptmenü, frei nutzbares CC0-Material und die unten genannten freien Komponenten. Er enthält **keine** Spieldateien, keinen Programmcode des Spiels und keine Texturen aus kostenpflichtigen Sammlungen.
 - Die Spieldateien auf deiner Festplatte werden nicht verändert. Die Mod arbeitet in einer eigenen Kopie. Ein Kopierschutz wird nicht umgangen.
 - Die Mod kommt ohne Gewähr. Soweit gesetzlich zulässig, haften wir nicht für Schäden. Sichere deine Spielstände.
 - **Rechteinhaber:** Wenn etwas an diesem Projekt nicht in Ordnung ist, bitte ein Issue eröffnen. Wir kümmern uns umgehend darum und entfernen beanstandete Inhalte.
@@ -26,19 +26,25 @@
 - **Ultrabreite Bildschirme (21:9)** werden ganz ausgefüllt
 - **Schärfe auch in der Ferne** und flüssigere Übergänge
 - **Alte Fehler behoben**, darunter mehrere Abstürze und sechs Aufgaben und Läden, die hängen bleiben konnten ([ganze Liste](FEHLER.md), verrät Teile der Handlung)
+- **Neu in v0.8.0:** Hauptmenü auf voller Breite: mit gemalten Seiten passend zum Menübild
+- **Neu in v0.8.0:** Glattere Kanten: an Mauern, Dächern und Figuren, auch mit neuem Licht ([Einstellungen](EINSTELLUNGEN.md#die-wichtigsten-schalter))
+- **Neu in v0.8.0:** Gegenstände tauschen: mit etwas in der Hand auf ein belegtes Fach klicken, auch Stapel gegen Stapel ([Einstellungen](EINSTELLUNGEN.md#die-wichtigsten-schalter))
+- **Neu in v0.8.0:** Einstellungen auf Englisch: deine Werte werden übernommen, die alten deutschen Namen gelten weiter ([Einstellungen](EINSTELLUNGEN.md#die-wichtigsten-schalter))
+- **Neu in v0.8.0:** Viele Bildfehler behoben: Schlitz in fahrenden Säulen, flackernde Lava, Kante im Himmel, blaue Kästen neben Portalen, schwarzer Strich im Breitbild, schwebende Hecken
+- **Neu in v0.8.0:** Unterbrochene Updates: das Setup macht dort weiter, wo es aufgehört hat
 - **Neu in v0.7.0:** Untertitel für Gespräche, einschaltbar, mit eigener Größe, Farbe und Hintergrund. Sie erscheinen in der Sprache deines Spiels, Deutsch oder Englisch. So geht es: [Untertitel](EINSTELLUNGEN.md#untertitel).
 
   ![Untertitel im Spiel](docs/bilder/untertitel.jpg)
 - **Neu in v0.7.0:** Rechtsklick auf das Zauberbuch zeigt die letzten Gespräche zum Nachlesen, jetzt auch in der englischen Fassung und richtig im Breitbild.
 - **Neu in v0.7.0:** Das Setup bietet „Nur Fehlerkorrekturen“ an: Bild wie 1999, ohne Download und ohne Rechnen. HD lässt sich später nachrüsten.
-- **Neu in v0.7.0:** Blickwinkel einstellbar (`Sichtfeld`, 60 bis 88 Grad), siehe [Einstellungen](EINSTELLUNGEN.md).
+- **Neu in v0.7.0:** Blickwinkel einstellbar (`FieldOfView`, 60 bis 88 Grad), siehe [Einstellungen](EINSTELLUNGEN.md).
 - **Neu in v0.7.0:** Umschalt + Linksklick bewegt ganze Stapel im Gepäck.
 - **Neu in v0.7.0:** Fenstermodus, auf Wunsch statt Vollbild. So geht es: [Im Fenster spielen](EINSTELLUNGEN.md#im-fenster-spielen).
 - **Neu in v0.7.0:** Tasten freier belegen, direkt im Menü des Spiels: Kombinationen wie `Strg+1`, Seitentasten der Maus und Mausrad. So geht es: [Tasten und Maus](EINSTELLUNGEN.md#tasten-und-maus-frei-belegen).
 - **Neu in v0.7.0:** Neues Licht an Häusern und Türen springt beim Näherkommen nicht mehr plötzlich an. Außerdem behoben: Wände, die beim Laufen ihr Aussehen änderten, verrutschte Texturen, Spalten an Türen und wechselnde Farben bei bunten Fenstern. Mehr in der [ganzen Liste](CHANGELOG.md).
 - **Neu in v0.7.0, für NVIDIA:** Spiegelungen und Eckenschatten sind einfacher aufgebaut, weil der Treiber eines Spielers daran abstürzte. Passiert es trotzdem, schaltet die Mod beide beim nächsten Start selbst ab: [Wenn der Grafiktreiber abstürzt](EINSTELLUNGEN.md#wenn-der-grafiktreiber-abstürzt). Wir haben selbst keine NVIDIA-Karte und freuen uns über Rückmeldungen.
-- **Neu in v0.6.2:** Ranken, Bäume und Zäune werden vollständig gezeigt (im Original fehlte je nach Blickrichtung ein Stück, abschaltbar mit `GanzeRanken=0`), Wasserfälle ohne grüne Streifen, ruhigere Lampen (`Flackern`), und Laternenlicht scheint nicht mehr durch Bäume
-- **Update-Hinweis** (ab v0.6.2): Beim Start über das Symbol fragt die Mod bei GitHub nach, ob es eine neue Version gibt. GitHub sieht dabei deine IP-Adresse, sonst wird nichts gesendet. Abschalten mit `UpdateSuche=0` in `LoL3HD.ini`
+- **Neu in v0.6.2:** Ranken, Bäume und Zäune werden vollständig gezeigt (im Original fehlte je nach Blickrichtung ein Stück, abschaltbar mit `FullFoliage=0`), Wasserfälle ohne grüne Streifen, ruhigere Lampen (`LampFlicker`), und Laternenlicht scheint nicht mehr durch Bäume
+- **Update-Hinweis** (ab v0.6.2): Beim Start über das Symbol fragt die Mod bei GitHub nach, ob es eine neue Version gibt. GitHub sieht dabei deine IP-Adresse, sonst wird nichts gesendet. Abschalten mit `UpdateCheck=0` in `LoL3HD.ini`
 - **Absturzbericht**, den du vorher lesen kannst und der nur mit deinem Klick verschickt wird
 
 In dem Projekt steckt sehr viel Handarbeit. Über 10.000 Texturen in 18 Gebieten wurden zugeordnet, neu aufgebaut oder hochgerechnet und geprüft. Dinge mit mehreren Zuständen, etwa heil, beschädigt und zerbrochen, wurden immer zusammen bearbeitet, damit alles erkennbar bleibt.
@@ -136,7 +142,7 @@ Mehr Tempo oder ein anderes Bild? Alle Schalter stehen in [Einstellungen](EINSTE
 
 Du kannst jederzeit unterbrechen, danach geht es an derselben Stelle weiter. Bei Updates wird nur neu gerechnet, was sich wirklich geändert hat.
 
-**Stand der Tests:** Unter Linux ist mit v0.7.0 das Update von v0.6.2 (deutsche GOG-Fassung) in schneller Qualität mit neuem Licht komplett durchgelaufen, danach startete das Spiel. Eine Neuinstallation der englischen Fassung lief zuletzt mit v0.6.2 komplett durch. Für Windows wurden einzelne Teile des Setups nur mit Wine geprüft, ein kompletter Durchlauf auf einem echten Windows-PC fehlt noch. Auf NVIDIA- und Intel-Grafik konnten wir v0.7.0 nicht testen. „Beste Qualität“ ist noch nicht komplett durchgelaufen. Rückmeldungen bitte als [Issue](https://github.com/meynti/lol3-hd-mod/issues).
+**Stand der Tests:** Unter Linux ist mit v0.8.0 das Update von v0.7.0 (deutsche GOG-Fassung) in schneller Qualität mit neuem Licht komplett durchgelaufen, danach startete das Spiel. Eine Neuinstallation der englischen Fassung lief zuletzt mit v0.6.2 komplett durch. Für Windows wurden einzelne Teile des Setups nur mit Wine geprüft, wir selbst haben auf einem echten Windows-PC noch keinen kompletten Durchlauf gemacht. Auf NVIDIA- und Intel-Grafik konnten wir v0.8.0 nicht testen. „Beste Qualität“ ist noch nicht komplett durchgelaufen. Rückmeldungen bitte als [Issue](https://github.com/meynti/lol3-hd-mod/issues).
 
 ### Deutsch oder Englisch?
 Die Sprache des **Setups** und die Sprache des **Spiels** sind unabhängig voneinander. Beide Setups nehmen beide GOG-Fassungen an, und die Mod ändert weder Sprache noch Stimmen oder Texte deines Spiels. Alle Bilder, aus denen die Texturen entstehen, sind in beiden Fassungen gleich. Das englische Setup heißt `LoL3-HD-Mod-Setup-English-…`. Wer die Menüs in der anderen Sprache möchte, startet einfach das andere Setup. Spielstände der deutschen Fassung lassen sich in der englischen nicht laden, das liegt am Originalspiel.
@@ -192,7 +198,7 @@ Nach einem Absturz fragt ein Fenster, ob du einen Bericht senden möchtest. Du s
 - Alle Lizenzen im Einzelnen: [LIZENZEN.md](LIZENZEN.md)
 - Die genannten Anbieter haben mit diesem Projekt nichts zu tun und unterstützen es nicht.
 
-Bei der Entwicklung wurden KI-Werkzeuge eingesetzt, sowohl beim Programmieren als auch beim Hochrechnen der Bilder.
+Bei der Entwicklung wurden KI-Werkzeuge eingesetzt, sowohl beim Programmieren als auch beim Hochrechnen der Bilder und beim Malen der Seiten neben dem Hauptmenü.
 
 ## Lizenz
 Unser eigener Code steht unter der [MIT-Lizenz](LICENSE). Die Werkzeuge für die Texturen liegen lesbar im Setup, Renderer und Setup gibt es bisher nur als fertige Programme. Die Lizenz gilt nur für diesen Code, nicht für *Lands of Lore III* und nicht für Bilder, die dein PC aus dem Spiel erzeugt.

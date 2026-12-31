@@ -2,6 +2,22 @@
 
 ## Deutsch
 
+### v0.8.0
+
+- Neu: Das Hauptmenü füllt jetzt den ganzen Bildschirm, mit gemalten Seiten passend zum Menübild.
+- Neu: Schräge Kanten von Mauern, Dächern und Figuren werden geglättet, auch mit neuem Licht. Abschalten mit „EdgeSmoothing=0“ in LoL3HD.ini.
+- Neu: Mit einem Gegenstand oder Stapel in der Hand tauscht ein Linksklick auf ein belegtes Fach beides, auch Stapel gegen Stapel.
+- Neu: Die Schalter in LoL3HD.ini heißen jetzt englisch. Deine Werte werden beim Update übernommen, die alte Datei bleibt als LoL3HD-alt.ini liegen. Alte Namen gelten weiter.
+- Behoben: In Säulen, die hoch und runter fahren, fuhr ein sichtbarer Schlitz mit. Dieser Fehler steckt schon im Original.
+- Behoben: Lavawände flackerten, und im Himmel war eine Kante zu sehen.
+- Behoben: Neben Portalen und Leuchteffekten waren ein blauer Kasten und weiße Streifen zu sehen.
+- Behoben: Im Breitbild stand manchmal ein schwarzer senkrechter Strich im rechten Bildteil.
+- Behoben: Über einem Tor schwebten Heckenstücke, und in einer Nische erschien ein falsches Bild.
+- Behoben: Harte Kanten in Fels- und Höhlenwänden, Splittermuster auf Granittreppen, Holzmaserung auf Seilen. Die Fachwerkwand an den Docks ist jetzt auch neu.
+- Schöner: Rosenhecken haben Tiefe zwischen den Blättern, eine fleckige Mauer in Draracles Höhle ist neu gebaut.
+- Behoben: Einige erledigte Aufgaben blieben im Tagebuch offen stehen.
+- Behoben: Nach einem abgebrochenen Update rechnete das Setup fast alles neu. Jetzt macht es dort weiter, wo es aufgehört hat.
+
 ### v0.7.0
 
 - Neu: Untertitel für Gespräche im Spiel, mit einstellbarer Größe, Farbe und Hintergrund. Einschalten mit „Untertitel=1“ in LoL3HD.ini. Zwischenfilme haben keine.
@@ -88,6 +104,22 @@
 - Mit F12 wechselst du im Spiel jederzeit zwischen alter und neuer Grafik.
 
 ## English
+
+### v0.8.0
+
+- New: the main menu now fills the whole screen, with painted sides that match the menu picture.
+- New: slanted edges of walls, roofs and figures are smoothed, also with the new lighting. Switch it off with "EdgeSmoothing=0" in LoL3HD.ini.
+- New: with an item or a stack in your hand, a left click on an occupied slot swaps the two, even stack for stack.
+- New: the settings in LoL3HD.ini now have English names. Your values are taken over during the update, the old file is kept as LoL3HD-alt.ini. Old names still work.
+- Fixed: pillars that move up and down had a visible gap that moved along with them. This bug is already in the original.
+- Fixed: lava walls flickered, and an edge was visible in the sky.
+- Fixed: a blue box and white streaks were visible next to portals and glowing effects.
+- Fixed: in widescreen a black vertical line sometimes appeared in the right part of the picture.
+- Fixed: pieces of hedge floated above a gate, and a wrong picture appeared in a niche.
+- Fixed: hard edges in rock and cave walls, a splinter pattern on granite stairs, wood grain on ropes. The timbered wall at the docks is now new as well.
+- Nicer: rose hedges have depth between the leaves, a blotchy wall in Draracle's cave has been rebuilt.
+- Fixed: some finished quests stayed open in the journal.
+- Fixed: after an interrupted update the setup recalculated almost everything. It now continues where it stopped.
 
 ### v0.7.0
 

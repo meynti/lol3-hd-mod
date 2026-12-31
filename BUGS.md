@@ -13,7 +13,7 @@ We collected old player reports about Lands of Lore III (version 1.07a) and chec
 | Volcano world: the lift goes up without the player | Jumping off the lift as it started left you stranded at the bottom. The platform now comes back after about two seconds. We do not know whether the old reports describe exactly this case. |
 | Victoria's shop stays closed | If you had not entered the shop between the second and the third portal, its shutters stayed closed afterwards. They now open once Victoria is back. |
 
-The fixes do not change any game files. To switch them off, set `Fehlerkorrekturen=0` under `[Spiel]` in `LoL3HD.ini`.
+The fixes do not change any game files. To switch them off, set `BugFixes=0` under `[Game]` in `LoL3HD.ini`.
 
 ## Fixed: crashes and graphics errors
 
@@ -30,6 +30,11 @@ The fixes do not change any game files. To switch them off, set `Fehlerkorrektur
 - Walls changed their look and stained glass its colour while walking
 - New lighting on houses and doors suddenly switched on as you came closer
 - The window with the latest conversations (right click on the spell book) was torn apart in widescreen and did not open in the English version
+- Pillars that move up and down had a visible gap that moved along with them
+- Lava walls flickered, and an edge was visible in the sky
+- A blue box and white streaks were visible next to portals and glowing effects
+- In widescreen a black vertical line sometimes appeared in the right part of the picture
+- Pieces of hedge floated above a gate, and a wrong picture appeared in a niche
 
 ## Not a bug
 

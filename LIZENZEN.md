@@ -10,6 +10,7 @@ Das Spiel selbst ist nicht enthalten. Nötig ist eine eigene, gekaufte Fassung (
 | Fotos für Mauern, Böden und Fels (`Stoffe/Flaechen`), Buchrücken | Poly Haven und ambientCG, Liste in QUELLEN.tsv | CC0 1.0 |
 | Zwei Gemälde: Bronzino „Bildnis eines jungen Mannes“, Géricault „Offizier der Gardejäger“ | Metropolitan Museum of Art (Open Access); Foto von Wilfredo Rafael Rodriguez Hernandez, Wikimedia Commons | CC0 1.0 |
 | Foto der Erde, Raumsonde Galileo, 1990 (ARC-1990-AC91-2008) | NASA. Die NASA unterstützt dieses Projekt nicht. | kein Urheberrecht nach den Bildregeln der NASA, nicht CC0 |
+| Gemalte Seiten neben dem Menübild (`menue_rand.bin`) | dieses Projekt, mit dem Bildmodell RealVisXL V5.0 gemalt, in Farbe und Stimmung an das Menü des Spiels angelehnt. Enthält kein Originalbild | kein CC0; das Modell steht unter CreativeML OpenRAIL++-M, dessen Hersteller an den Ergebnissen keine Rechte beansprucht |
 | Modelle zum Hochrechnen (4x-PBRify), hier im ONNX-Format | PBRify_Remix von Kim2091 | CC0 1.0 |
 | Videodekoder dav1d 1.5.5, fest im Renderer (`glide2x.dll`). Spielt nur Filme im Ordner `HDFilme` ab, die diese Fassung nicht enthält | VideoLAN und dav1d-Autoren, downloads.videolan.org | BSD-2-Clause, Text unten |
 | Wissen über die Dateiformate des Spiels | KForestland/Lands-of-lore-3-re | MIT, Text unten |

@@ -12,7 +12,7 @@
 - *Lands of Lore* and all related names, trademarks, images, sounds, texts and software belong to Electronic Arts Inc. or their respective owners. We claim no rights to them.
 - This project is **unofficial**. The name of the game is only used to say what the mod is for. It is not affiliated with, supported by or endorsed by Electronic Arts, Westwood Studios or GOG.
 - It is **non-commercial**: no sales, no ads, no donations.
-- The download contains only our own code, freely usable CC0 material and the free components listed below. It contains **no** game files, no program code from the game and no textures from paid libraries.
+- The download contains only our own code, our own painted sides for the main menu, freely usable CC0 material and the free components listed below. It contains **no** game files, no program code from the game and no textures from paid libraries.
 - The game files on your disk are not modified. The mod works in its own copy. No copy protection is bypassed.
 - The mod comes without warranty. To the extent permitted by law, we are not liable for damages. Back up your saves.
 - **Rights holders:** if anything about this project is a problem, please open an issue. We will look into it promptly and remove the content in question.
@@ -26,19 +26,25 @@
 - **Ultrawide screens (21:9)** are filled completely
 - **Sharp detail in the distance** and smoother transitions
 - **Old bugs fixed**, including several crashes and six quests and shops that could get stuck ([full list](BUGS.md), contains spoilers)
+- **New in v0.8.0:** Main menu in full width: with painted sides that match the menu picture
+- **New in v0.8.0:** Smoother edges: on walls, roofs and figures, also with the new lighting ([Settings](SETTINGS.md#the-most-important-settings))
+- **New in v0.8.0:** Swap items: click an occupied slot with something in your hand, even stack for stack ([Settings](SETTINGS.md#the-most-important-settings))
+- **New in v0.8.0:** Settings in English: your own values are taken over, the old German names still work ([Settings](SETTINGS.md#the-most-important-settings))
+- **New in v0.8.0:** Many picture errors fixed: a gap in moving pillars, flickering lava, an edge in the sky, blue boxes next to portals, a black line in widescreen, floating hedges
+- **New in v0.8.0:** Interrupted updates: the setup continues where it stopped
 - **New in v0.7.0:** optional subtitles for conversations, with your own size, colour and background. They appear in the language of your game, English or German. How to: [Subtitles](SETTINGS.md#subtitles).
 
   ![Subtitles in the English edition](docs/bilder/subtitles.jpg)
 - **New in v0.7.0:** right-click the spell book to read the latest conversations again, now also in the English version and displayed properly in widescreen.
 - **New in v0.7.0:** the setup offers "bug fixes only": the look of 1999, no download, no calculating. HD can be added later.
-- **New in v0.7.0:** adjustable field of view (`Sichtfeld`, 60 to 88 degrees), see [Settings](SETTINGS.md).
+- **New in v0.7.0:** adjustable field of view (`FieldOfView`, 60 to 88 degrees), see [Settings](SETTINGS.md).
 - **New in v0.7.0:** Shift + left click moves whole stacks in your inventory.
 - **New in v0.7.0:** window mode, if you prefer it to fullscreen. How to: [Playing in a window](SETTINGS.md#playing-in-a-window).
 - **New in v0.7.0:** more freedom for your keys, right in the game menu: combinations like `Ctrl+1`, side buttons of the mouse and the mouse wheel. How to: [Keys and mouse](SETTINGS.md#choosing-your-own-keys-and-mouse-buttons).
 - **New in v0.7.0:** the new lighting on houses and doors no longer switches on suddenly as you come closer. Also fixed: walls that changed their look while walking, shifted textures, gaps at doors and stained glass that changed colour. More in the [full list](CHANGELOG.md).
 - **New in v0.7.0, for NVIDIA:** reflections and corner shadows are built more simply, because one player's driver crashed on them. If it still happens, the mod switches both off by itself at the next start: [If the graphics driver crashes](SETTINGS.md#if-the-graphics-driver-crashes). We have no NVIDIA card ourselves, so feedback is very welcome.
-- **New in v0.6.2:** vines, trees and fences are shown completely (in the original a piece was missing depending on where you looked, switch it off with `GanzeRanken=0`), waterfalls without green streaks, calmer lamps (`Flackern`), and lantern light no longer shines through trees
-- **Update notice** (from v0.6.2): when started from the icon, the mod asks GitHub whether there is a new version. GitHub sees your IP address, nothing else is sent. Switch it off with `UpdateSuche=0` in `LoL3HD.ini`
+- **New in v0.6.2:** vines, trees and fences are shown completely (in the original a piece was missing depending on where you looked, switch it off with `FullFoliage=0`), waterfalls without green streaks, calmer lamps (`LampFlicker`), and lantern light no longer shines through trees
+- **Update notice** (from v0.6.2): when started from the icon, the mod asks GitHub whether there is a new version. GitHub sees your IP address, nothing else is sent. Switch it off with `UpdateCheck=0` in `LoL3HD.ini`
 - **Crash report** that you can read first and that is only sent when you click
 
 A great deal of manual work went into this. More than 10,000 textures across 18 areas were matched, rebuilt or upscaled, and checked. Objects with several states, such as intact, damaged and broken, were always handled together so that everything stays recognisable.
@@ -136,7 +142,7 @@ Want more speed or a different look? All switches are explained in [Settings](SE
 
 You can stop at any time and continue later from the same point. Updates only recompute what has actually changed.
 
-**Test status:** on Linux, the update from v0.6.2 to v0.7.0 (German GOG edition) has run from start to finish in fast quality with the new lighting, and the game started afterwards. A new installation of the English edition last ran completely with v0.6.2. For Windows, individual parts of the setup have only been checked under Wine; a complete run on a real Windows PC is still missing. We could not test v0.7.0 on NVIDIA or Intel graphics. “Best quality” has not been run from start to finish yet. Please send feedback as an [issue](https://github.com/meynti/lol3-hd-mod/issues).
+**Test status:** On Linux, the update from v0.7.0 to v0.8.0 (German GOG edition) has run from start to finish in fast quality with the new lighting, and the game started afterwards. A new installation of the English edition last ran completely with v0.6.2. For Windows, individual parts of the setup have only been checked under Wine; we have not done a complete run on a real Windows PC ourselves yet. We could not test v0.8.0 on NVIDIA or Intel graphics. “Best quality” has not been run from start to finish yet. Please send feedback as an [issue](https://github.com/meynti/lol3-hd-mod/issues).
 
 ### English or German?
 The language of the **setup** and the language of the **game** are independent. Both setups accept both GOG editions, and the mod never changes the language, voices or texts of your game. All images that the textures are made from are identical in both editions. To change the language of the menus, run the other setup. Saved games from the German edition cannot be loaded in the English one: that is how the original game works.
@@ -192,7 +198,7 @@ After a crash, a window asks whether you want to send a report. You see the exac
 - All licences in detail: [LIZENZEN.md](LIZENZEN.md)
 - These providers are not involved in this project and do not endorse it.
 
-AI tools were used during development, both for programming and for upscaling the images.
+AI tools were used during development, for programming, for upscaling the images and for painting the sides next to the main menu.
 
 ## Licence
 Our own code is released under the [MIT licence](LICENSE). The texture tools are included in readable form in the setup; the renderer and the setup are currently available as finished programs only. The licence covers only that code, not *Lands of Lore III* and not images your PC creates from the game.

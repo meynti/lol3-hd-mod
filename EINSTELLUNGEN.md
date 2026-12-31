@@ -12,35 +12,38 @@ Du musst hier nichts ändern. Die Mod erkennt deinen Bildschirm selbst und füll
 
 **Du kannst nichts kaputt machen.** Ungültige Werte ersetzt die Mod durch die Vorgabe und schreibt das in `LoL3HD.log`. Fehlt eine Zeile, gilt ebenfalls die Vorgabe. Willst du alles zurücksetzen, lösche die Datei und starte das Setup noch einmal. Deine Änderungen bleiben bei Updates erhalten.
 
+**Seit v0.8.0 heißen die Schalter englisch.** Beim Update übernimmt das Setup deine Werte, die alte Datei bleibt als `LoL3HD-alt.ini` liegen. Die früheren deutschen Namen gelten weiter. Steht beides in der Datei, zählt der englische Name.
+
 ## Die wichtigsten Schalter
 Das Spiel zeigt rund 31 Bilder pro Sekunde, so ist es programmiert. Deine Grafikkarte hat also etwa **32 Millisekunden (ms) Zeit je Bild**. Solange sie darunter bleibt, läuft das Spiel mit vollem Tempo, und Sparen bringt nichts.
 
 | Schalter | Was er tut | Was er kostet | Empfehlung |
 |---|---|---|---|
-| `[Licht] An` | Neues Licht: Lampen beleuchten Wände und Böden, mit Tiefe, Glanz, Spiegelungen und Schatten. `0` = aus | **Am meisten.** Auf einer RX 9070 XT 1,5 bis 3 ms je Bild in Full HD, 2 bis 6,5 ms in 2560×1440 | `1`, auf schwachen Karten `0` |
-| `[Render] Aufloesung` | Wie fein gerechnet wird, in Prozent deines Bildschirms (40 bis 200). Das Bild bleibt immer im Vollbild | 50 heißt nur ein Viertel der Bildpunkte, 200 das Vierfache | `100`. Ruckelt es, zuerst `75`, dann `50` |
-| `[Licht] Stufe` | Güte der Spiegelungen, `1` bis `3` | Wenig | `2` |
-| `[Licht] Spiegelung`, `Eckenschatten`, `Lichtschein` | Stärke in Prozent, `0` = aus, höchstens 200 | Wenig | `100` |
-| `[Licht] Relief`, `Glanz`, `Laternen` | Stärke in Prozent: Tiefe der Oberflächen, Glanz, Helligkeit der Laternen im Freien | Nichts, reine Geschmackssache | `100` |
-| `[Render] Anisotrop` | Schärfe von schräg gesehenen Böden und Wänden: 0, 2, 4, 8, 16 | Kaum messbar | `16` |
+| `[Lighting] Enabled` | Neues Licht: Lampen beleuchten Wände und Böden, mit Tiefe, Glanz, Spiegelungen und Schatten. `0` = aus | **Am meisten.** Auf einer RX 9070 XT 1,5 bis 3 ms je Bild in Full HD, 2 bis 6,5 ms in 2560×1440 | `1`, auf schwachen Karten `0` |
+| `[Render] Resolution` | Wie fein gerechnet wird, in Prozent deines Bildschirms (40 bis 200). Das Bild bleibt immer im Vollbild | 50 heißt nur ein Viertel der Bildpunkte, 200 das Vierfache | `100`. Ruckelt es, zuerst `75`, dann `50` |
+| `[Lighting] Quality` | Güte der Spiegelungen, `1` bis `3` | Wenig | `2` |
+| `[Lighting] Reflections`, `CornerShadows`, `Glow` | Stärke in Prozent, `0` = aus, höchstens 200 | Wenig | `100` |
+| `[Lighting] SurfaceDepth`, `Gloss`, `Lanterns` | Stärke in Prozent: Tiefe der Oberflächen, Glanz, Helligkeit der Laternen im Freien | Nichts, reine Geschmackssache | `100` |
+| `[Render] Anisotropic` | Schärfe von schräg gesehenen Böden und Wänden: 0, 2, 4, 8, 16 | Kaum messbar | `16` |
 | `[Render] VSync` | `1` verhindert, dass das Bild beim Drehen zerreißt | Nichts | `1` |
-| `[Render] MSAA` | Kantenglättung: 0, 2, 4, 8. Wirkt nur bei `[Licht] An=0` | Mittel | `0` |
+| `[Render] MSAA` | Kantenglättung: 0, 2, 4, 8. Wirkt nur bei `[Lighting] Enabled=0` | Mittel | `0` |
 | `[Render] Gamma` | Helligkeit in Prozent, 50 bis 300. `0` = der Regler im Spiel gilt | Nichts | `0` |
-| `[Render] Breitbild` | `0` = altes 4:3-Bild mit Rändern | Nichts | `1` |
-| `[Render] Fenster` und `FensterGroesse` | `1` = im Fenster spielen, siehe [Im Fenster spielen](#im-fenster-spielen) | Kleineres Fenster = schneller | `0` (Vollbild) |
-| `[Render] Sichtfeld` | Blickwinkel in Grad über die ganze Bildbreite, 60 bis 88. Größer = du siehst mehr zur Seite. `0` = automatisch. Wirkt nur bei Breitbild. Mehr als 88 geht nicht, weil das Spiel dahinter nichts mehr zeichnet | Nichts | `0` |
-| `[Render] GanzeRanken` | `1` = Ranken, Bäume und Zäune werden vollständig gezeigt. `0` = wie im Original, dort fehlt am Rand manchmal ein Stück | Kaum messbar | `1` |
-| `[Texturen] Ersetzen` | `0` = Originaltexturen. Im Spiel geht das auch mit F12 | Nichts | `1` |
-| `[Texturen] SpeicherMB` | Grafikspeicher für Texturen, 256 bis 1536 | Zu klein: kurzes Stocken beim Umsehen | `1024`, bei 2-GB-Karten `512` |
-| `[Spiel] Fehlerkorrekturen` | Behebt Aufgaben, die im Original hängen bleiben können (zum Beispiel Sioned und der blaue Edelstein). `0` = wie 1999 | Nichts | `1` |
-| `[Spiel] StapelBewegen` | `1` = Umschalt + Linksklick auf ein Fach nimmt den ganzen Stapel in die Hand. Mit einem Stapel in der Hand legt derselbe Klick alles ab, was hineinpasst. Ohne Umschalt geht es Stück für Stück wie bisher. Noch nicht bezahlte Ware beim Händler bleibt immer einzeln. `0` = aus | Nichts | `1` |
-| `[Spiel] Untertitel` und drei weitere | Untertitel bei Gesprächen, siehe [Untertitel](#untertitel) | Nichts | `0` (aus) |
-| `[Spiel] UpdateSuche` | Beim Start auf GitHub nach einem Update sehen. `0` = nie. GitHub sieht dabei deine IP-Adresse, Angaben zum Spiel werden nicht gesendet | Start dauert wenige Sekunden länger | `1` |
-| `[Bild] LichtAnheben` | Hebt sehr dunkle Stellen an, 0.0 bis 1.0 | Nichts | `0.2`. Zu dunkel? `0.35` |
-| `[Bild] Helligkeit` | Gesamthelligkeit, 0.3 bis 3.0 | Nichts | `1.0` |
-| `[Bild] Flackern` | Flackern der Lampen in Prozent: `0` = ganz ruhig, `100` = wie im Original (dort blinken manche Räume stark) | Nichts | `20` |
-| `[Bild] Detailkontrast` | Betont feine Strukturen, 0.0 bis 1.0 | Kaum messbar | `0.2` |
-| `[Bild] LodBias` | Schärfe in der Ferne, -2.0 bis 2.0. Kleiner ist schärfer, kann aber flimmern | Kaum messbar | `-0.25` |
+| `[Render] Widescreen` | `0` = altes 4:3-Bild mit Rändern | Nichts | `1` |
+| `[Render] Windowed` und `WindowSize` | `1` = im Fenster spielen, siehe [Im Fenster spielen](#im-fenster-spielen) | Kleineres Fenster = schneller | `0` (Vollbild) |
+| `[Render] FieldOfView` | Blickwinkel in Grad über die ganze Bildbreite, 60 bis 88. Größer = du siehst mehr zur Seite. `0` = automatisch. Wirkt nur bei Breitbild. Mehr als 88 geht nicht, weil das Spiel dahinter nichts mehr zeichnet | Nichts | `0` |
+| `[Render] EdgeSmoothing` | `1` = schräge Kanten von Mauern, Dächern und Figuren werden geglättet, auch mit neuem Licht. Schrift und Leiste bleiben unverändert | Gering | `1` |
+| `[Render] FullFoliage` | `1` = Ranken, Bäume und Zäune werden vollständig gezeigt. `0` = wie im Original, dort fehlt am Rand manchmal ein Stück | Kaum messbar | `1` |
+| `[Textures] Replace` | `0` = Originaltexturen. Im Spiel geht das auch mit F12 | Nichts | `1` |
+| `[Textures] MemoryMB` | Grafikspeicher für Texturen, 256 bis 1536 | Zu klein: kurzes Stocken beim Umsehen | `1024`, bei 2-GB-Karten `512` |
+| `[Game] BugFixes` | Behebt Aufgaben, die im Original hängen bleiben können (zum Beispiel Sioned und der blaue Edelstein). `0` = wie 1999 | Nichts | `1` |
+| `[Game] MoveStacks` | `1` = Umschalt + Linksklick auf ein Fach nimmt den ganzen Stapel in die Hand. Mit einem Stapel in der Hand legt derselbe Klick alles ab, was hineinpasst. Ohne Umschalt geht es Stück für Stück wie bisher. Hast du etwas in der Hand und klickst auf ein Fach mit einem anderen Gegenstand, wird getauscht, auch Stapel gegen Stapel. Noch nicht bezahlte Ware beim Händler bleibt immer einzeln. `0` = aus | Nichts | `1` |
+| `[Game] Subtitles` und drei weitere | Untertitel bei Gesprächen, siehe [Untertitel](#untertitel) | Nichts | `0` (aus) |
+| `[Game] UpdateCheck` | Beim Start auf GitHub nach einem Update sehen. `0` = nie. GitHub sieht dabei deine IP-Adresse, Angaben zum Spiel werden nicht gesendet | Start dauert wenige Sekunden länger | `1` |
+| `[Image] LiftShadows` | Hebt sehr dunkle Stellen an, 0.0 bis 1.0 | Nichts | `0.2`. Zu dunkel? `0.35` |
+| `[Image] Brightness` | Gesamthelligkeit, 0.3 bis 3.0 | Nichts | `1.0` |
+| `[Image] LampFlicker` | Flackern der Lampen in Prozent: `0` = ganz ruhig, `100` = wie im Original (dort blinken manche Räume stark) | Nichts | `20` |
+| `[Image] DetailContrast` | Betont feine Strukturen, 0.0 bis 1.0 | Kaum messbar | `0.2` |
+| `[Image] LodBias` | Schärfe in der Ferne, -2.0 bis 2.0. Kleiner ist schärfer, kann aber flimmern | Kaum messbar | `-0.25` |
 
 ## Gemessen
 RX 9070 XT, je vier (1440p) und drei (Full HD) Orte. Zeit der Grafikkarte je Bild, 32 ms wären die Grenze:
@@ -54,24 +57,24 @@ RX 9070 XT, je vier (1440p) und drei (Full HD) Orte. Zeit der Grafikkarte je Bil
 Die Karte lief dabei nicht mit vollem Takt, sie langweilt sich. Schwächere Karten brauchen entsprechend länger, dort haben wir noch nicht gemessen.
 
 ## Untertitel
-Das Original hat keine Untertitel. Mit der Mod kannst du sie einschalten. Alle vier Zeilen stehen in der `LoL3HD.ini` unter `[Spiel]`. Fehlen sie bei dir (Installation vor v0.7.0), trage sie dort einfach selbst ein.
+Das Original hat keine Untertitel. Mit der Mod kannst du sie einschalten. Alle vier Zeilen stehen in der `LoL3HD.ini` unter `[Game]`. Fehlen sie bei dir (Installation vor v0.7.0), trage sie dort einfach selbst ein.
 
 | Zeile | Was sie tut | Mögliche Werte | Vorgabe |
 |---|---|---|---|
-| `Untertitel` | Schaltet die Untertitel ein | `1` = an, `0` = aus | `0` |
-| `UntertitelGroesse` | Größe der Schrift in Prozent | `50` bis `250` | `100` |
-| `UntertitelFarbe` | Farbe der Schrift | `0` = jeder Sprecher hat seine Farbe (Copper weiß, Goldy grün). Sonst sechs Stellen, siehe unten | `0` |
-| `UntertitelHintergrund` | Dunkler Kasten hinter der Schrift, in Prozent | `0` = keiner, `100` = ganz schwarz | `0` |
+| `Subtitles` | Schaltet die Untertitel ein | `1` = an, `0` = aus | `0` |
+| `SubtitleSize` | Größe der Schrift in Prozent | `50` bis `250` | `100` |
+| `SubtitleColor` | Farbe der Schrift | `0` = jeder Sprecher hat seine Farbe (Copper weiß, Goldy grün). Sonst sechs Stellen, siehe unten | `0` |
+| `SubtitleBackground` | Dunkler Kasten hinter der Schrift, in Prozent | `0` = keiner, `100` = ganz schwarz | `0` |
 
 **Farben zum Abschreiben:** `FFFFFF` weiß, `FFE000` gelb, `FFA040` orange, `80FF80` hellgrün, `80D0FF` hellblau. Es gehen alle Farben in der Schreibweise RRGGBB, wie auf Webseiten.
 
 Beispiel: große gelbe Schrift auf dunklem Kasten
 ```ini
-[Spiel]
-Untertitel=1
-UntertitelGroesse=140
-UntertitelFarbe=FFE000
-UntertitelHintergrund=60
+[Game]
+Subtitles=1
+SubtitleSize=140
+SubtitleColor=FFE000
+SubtitleBackground=60
 ```
 Gut zu wissen:
 - Ein Satz bleibt so lange stehen, wie er gesprochen wird. Lange Sätze werden seitenweise weitergeblättert.
@@ -102,12 +105,12 @@ Gut zu wissen:
 Normal läuft das Spiel im Vollbild. Für ein Fenster stehen in `LoL3HD.ini` unter `[Render]` zwei Zeilen:
 
 ```ini
-Fenster=1
-FensterGroesse=1280x720
+Windowed=1
+WindowSize=1280x720
 ```
 
-- `Fenster`: `1` = Fenster, `0` = Vollbild.
-- `FensterGroesse`: Größe des Bildes, Breite x Höhe. Leer = drei Viertel des Bildschirms. Die Form zählt mit: `1024x768` zeigt das Spiel in 4:3, `1280x720` in 16:9, `1720x720` in 21:9.
+- `Windowed`: `1` = Fenster, `0` = Vollbild.
+- `WindowSize`: Größe des Bildes, Breite x Höhe. Leer = drei Viertel des Bildschirms. Die Form zählt mit: `1024x768` zeigt das Spiel in 4:3, `1280x720` in 16:9, `1720x720` in 21:9.
 
 Gut zu wissen:
 - Beim Spielen bleibt die Maus im Fenster. **Alt+Tab** gibt sie frei. Zurück geht es mit Alt+Tab oder einem Klick ins Bild; dieser Klick löst im Spiel nichts aus.
@@ -125,7 +128,7 @@ Auf manchen Grafikkarten, bisher gemeldet bei NVIDIA, kann der Treiber beim neue
 2. Die Mod merkt sich das in der Datei `Grafik-Rueckfall.txt` im Installationsordner. Deine `LoL3HD.ini` ändert sie nicht.
 3. **Noch einmal versuchen:** Datei `Grafik-Rueckfall.txt` löschen und das Spiel starten. Nach einem neuen Grafiktreiber probiert die Mod es von selbst wieder.
 
-Stürzt es weiter ab, setze unter `[Licht]` den Wert `An=0`. Schick uns dann bitte den Absturzbericht, das hilft sehr.
+Stürzt es weiter ab, setze unter `[Lighting]` den Wert `Enabled=0`. Schick uns dann bitte den Absturzbericht, das hilft sehr.
 
 ## Drei fertige Beispiele
 Nur diese Zeilen ändern, alles andere stehen lassen.
@@ -133,31 +136,31 @@ Nur diese Zeilen ändern, alles andere stehen lassen.
 **Beste Qualität** (starke Grafikkarte)
 ```ini
 [Render]
-Aufloesung=150
-[Licht]
-An=1
-Stufe=3
+Resolution=150
+[Lighting]
+Enabled=1
+Quality=3
 ```
 
 **Ausgewogen** (Vorgabe, für die meisten richtig)
 ```ini
 [Render]
-Aufloesung=100
-[Licht]
-An=1
-Stufe=2
+Resolution=100
+[Lighting]
+Enabled=1
+Quality=2
 ```
 
 **Schwache Grafikkarte** (oder Grafik im Prozessor)
 ```ini
 [Render]
-Aufloesung=75
-[Licht]
-An=0
-[Texturen]
-SpeicherMB=512
+Resolution=75
+[Lighting]
+Enabled=0
+[Textures]
+MemoryMB=512
 ```
-Reicht das nicht, `Aufloesung=50`.
+Reicht das nicht, `Resolution=50`.
 
 ## Fragen
 - **Ist es zu dunkel oder zu hell?** Zuerst den Regler im Spiel benutzen (Optionen, Grafik, Gamma).

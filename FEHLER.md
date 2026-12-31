@@ -13,7 +13,7 @@ Wir haben alte Spielerberichte zu Lands of Lore III (Version 1.07a) gesammelt un
 | Vulkanwelt: Der Aufzug fährt ohne den Spieler hoch | Wer vom anfahrenden Aufzug sprang, saß unten fest. Die Plattform kommt jetzt nach etwa zwei Sekunden zurück. Ob die alten Berichte genau das meinen, wissen wir nicht. |
 | Victorias Laden bleibt geschlossen | Wer den Laden zwischen dem zweiten und dem dritten Portal nicht betreten hatte, stand danach vor geschlossenen Läden. Sie gehen jetzt auf, sobald Victoria zurück ist. |
 
-Die Korrekturen ändern keine Spieldateien. Abschalten: in `LoL3HD.ini` unter `[Spiel]` den Wert `Fehlerkorrekturen=0` setzen.
+Die Korrekturen ändern keine Spieldateien. Abschalten: in `LoL3HD.ini` unter `[Game]` den Wert `BugFixes=0` setzen.
 
 ## Behoben: Abstürze und Bildfehler
 
@@ -30,6 +30,11 @@ Die Korrekturen ändern keine Spieldateien. Abschalten: in `LoL3HD.ini` unter `[
 - Wände änderten beim Laufen ihr Aussehen, bunte Fenster ihre Farbe
 - Neues Licht an Häusern und Türen sprang beim Näherkommen plötzlich an
 - Das Fenster mit den letzten Gesprächen (Rechtsklick auf das Zauberbuch) war im Breitbild zerrissen und ging in der englischen Fassung nicht auf
+- In Säulen, die hoch und runter fahren, fuhr ein sichtbarer Schlitz mit
+- Lavawände flackerten, im Himmel war eine Kante zu sehen
+- Neben Portalen und Leuchteffekten waren ein blauer Kasten und weiße Streifen zu sehen
+- Im Breitbild stand manchmal ein schwarzer senkrechter Strich im rechten Bildteil
+- Über einem Tor schwebten Heckenstücke, in einer Nische erschien ein falsches Bild
 
 ## Kein Fehler
 
