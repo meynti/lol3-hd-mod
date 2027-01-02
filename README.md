@@ -26,6 +26,9 @@
 - **Ultrawide screens (21:9)** are filled completely
 - **Sharp detail in the distance** and smoother transitions
 - **Old bugs fixed**, including several crashes and six quests and shops that could get stuck ([full list](BUGS.md), contains spoilers)
+- **New in v0.9.1:** Quicksave: F5 saves, F9 loads, also after death. There is one quicksave, listed in the "load" menu. "Saved" appears briefly on screen ([Settings](SETTINGS.md#the-most-important-settings))
+- **New in v0.9.1:** Autosave in the "load" list: you can now pick it like any other save
+- **New in v0.9.1:** Screen edge speed: the mouse speed slider in the game menu sets how fast the view turns at the edge of the screen ([Settings](SETTINGS.md#the-most-important-settings))
 - **New in v0.8.0:** Main menu in full width: with painted sides that match the menu picture
 - **New in v0.8.0:** Smoother edges: on walls, roofs and figures, also with the new lighting ([Settings](SETTINGS.md#the-most-important-settings))
 - **New in v0.8.0:** Swap items: click an occupied slot with something in your hand, even stack for stack ([Settings](SETTINGS.md#the-most-important-settings))
@@ -142,7 +145,7 @@ Want more speed or a different look? All switches are explained in [Settings](SE
 
 You can stop at any time and continue later from the same point. Updates only recompute what has actually changed.
 
-**Test status:** On Linux, the update from v0.7.0 to v0.8.0 (German GOG edition) has run from start to finish in fast quality with the new lighting, and the game started afterwards. A new installation of the English edition last ran completely with v0.6.2. For Windows, individual parts of the setup have only been checked under Wine; we have not done a complete run on a real Windows PC ourselves yet. We could not test v0.8.0 on NVIDIA or Intel graphics. “Best quality” has not been run from start to finish yet. Please send feedback as an [issue](https://github.com/meynti/lol3-hd-mod/issues).
+**Test status:** With v0.9.1 we checked quicksave and quickload in the German game on Linux, also after death and with a damaged file, plus the “bug fixes only” installation. Textures and tools are the same as in v0.8.0. The last complete run with HD graphics and the new lighting was the update from v0.7.0 to v0.8.0 (German GOG edition, Linux). A new installation of the English edition last ran completely with v0.6.2. For Windows, individual parts of the setup have only been checked under Wine; we have not done a complete run on a real Windows PC ourselves yet. We could not test v0.9.1 on NVIDIA or Intel graphics. “Best quality” has not been run from start to finish yet. Please send feedback as an [issue](https://github.com/meynti/lol3-hd-mod/issues).
 
 ### English or German?
 The language of the **setup** and the language of the **game** are independent. Both setups accept both GOG editions, and the mod never changes the language, voices or texts of your game. All images that the textures are made from are identical in both editions. To change the language of the menus, run the other setup. Saved games from the German edition cannot be loaded in the English one: that is how the original game works.

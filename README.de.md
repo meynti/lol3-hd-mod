@@ -26,6 +26,9 @@
 - **Ultrabreite Bildschirme (21:9)** werden ganz ausgefüllt
 - **Schärfe auch in der Ferne** und flüssigere Übergänge
 - **Alte Fehler behoben**, darunter mehrere Abstürze und sechs Aufgaben und Läden, die hängen bleiben konnten ([ganze Liste](FEHLER.md), verrät Teile der Handlung)
+- **Neu in v0.9.1:** Schnellspeichern: F5 speichert, F9 lädt, auch nach dem Tod. Es gibt einen Schnellspeicherstand, er steht im Menü „Laden“. Im Bild erscheint kurz „Gespeichert“ ([Einstellungen](EINSTELLUNGEN.md#die-wichtigsten-schalter))
+- **Neu in v0.9.1:** Automatischer Spielstand in der Liste „Laden“: er lässt sich jetzt auswählen wie jeder andere
+- **Neu in v0.9.1:** Tempo am Bildschirmrand: „Mausbewegungstempo“ im Spielmenü regelt, wie schnell das Bild am Rand mitschwenkt ([Einstellungen](EINSTELLUNGEN.md#die-wichtigsten-schalter))
 - **Neu in v0.8.0:** Hauptmenü auf voller Breite: mit gemalten Seiten passend zum Menübild
 - **Neu in v0.8.0:** Glattere Kanten: an Mauern, Dächern und Figuren, auch mit neuem Licht ([Einstellungen](EINSTELLUNGEN.md#die-wichtigsten-schalter))
 - **Neu in v0.8.0:** Gegenstände tauschen: mit etwas in der Hand auf ein belegtes Fach klicken, auch Stapel gegen Stapel ([Einstellungen](EINSTELLUNGEN.md#die-wichtigsten-schalter))
@@ -142,7 +145,7 @@ Mehr Tempo oder ein anderes Bild? Alle Schalter stehen in [Einstellungen](EINSTE
 
 Du kannst jederzeit unterbrechen, danach geht es an derselben Stelle weiter. Bei Updates wird nur neu gerechnet, was sich wirklich geändert hat.
 
-**Stand der Tests:** Unter Linux ist mit v0.8.0 das Update von v0.7.0 (deutsche GOG-Fassung) in schneller Qualität mit neuem Licht komplett durchgelaufen, danach startete das Spiel. Eine Neuinstallation der englischen Fassung lief zuletzt mit v0.6.2 komplett durch. Für Windows wurden einzelne Teile des Setups nur mit Wine geprüft, wir selbst haben auf einem echten Windows-PC noch keinen kompletten Durchlauf gemacht. Auf NVIDIA- und Intel-Grafik konnten wir v0.8.0 nicht testen. „Beste Qualität“ ist noch nicht komplett durchgelaufen. Rückmeldungen bitte als [Issue](https://github.com/meynti/lol3-hd-mod/issues).
+**Stand der Tests:** Mit v0.9.1 haben wir Schnellspeichern und Schnellladen im deutschen Spiel unter Linux geprüft, auch nach dem Tod und mit einer beschädigten Datei, dazu die Installation „Nur Fehlerkorrekturen“. Texturen und Werkzeuge sind dieselben wie in v0.8.0. Der letzte komplette Durchlauf mit HD-Grafik und neuem Licht war das Update von v0.7.0 auf v0.8.0 (deutsche GOG-Fassung, Linux). Eine Neuinstallation der englischen Fassung lief zuletzt mit v0.6.2 komplett durch. Für Windows wurden einzelne Teile des Setups nur mit Wine geprüft, wir selbst haben auf einem echten Windows-PC noch keinen kompletten Durchlauf gemacht. Auf NVIDIA- und Intel-Grafik konnten wir v0.9.1 nicht testen. „Beste Qualität“ ist noch nicht komplett durchgelaufen. Rückmeldungen bitte als [Issue](https://github.com/meynti/lol3-hd-mod/issues).
 
 ### Deutsch oder Englisch?
 Die Sprache des **Setups** und die Sprache des **Spiels** sind unabhängig voneinander. Beide Setups nehmen beide GOG-Fassungen an, und die Mod ändert weder Sprache noch Stimmen oder Texte deines Spiels. Alle Bilder, aus denen die Texturen entstehen, sind in beiden Fassungen gleich. Das englische Setup heißt `LoL3-HD-Mod-Setup-English-…`. Wer die Menüs in der anderen Sprache möchte, startet einfach das andere Setup. Spielstände der deutschen Fassung lassen sich in der englischen nicht laden, das liegt am Originalspiel.

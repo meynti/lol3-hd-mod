@@ -2,6 +2,12 @@
 
 ## Deutsch
 
+### v0.9.1
+
+- Neu: F5 speichert schnell, F9 lädt den Schnellspeicherstand. Es gibt immer nur einen, er steht im Menü „Laden“ in der Liste. In der Bildmitte steht kurz „Gespeichert“. Abschalten mit „QuickSave=0“ in LoL3HD.ini.
+- Neu: Der automatische Spielstand steht jetzt auch in der Liste „Laden“. Autospeichern und normale Spielstände bleiben, wie sie sind.
+- Neu: „Mausbewegungstempo“ im Spielmenü (Optionen, Diverse Steuerungen) regelt jetzt, wie schnell das Bild am Bildschirmrand mitschwenkt. Mitte = wie bisher, nach links langsamer. Der Mauszeiger bleibt gleich schnell.
+
 ### v0.8.0
 
 - Neu: Das Hauptmenü füllt jetzt den ganzen Bildschirm, mit gemalten Seiten passend zum Menübild.
@@ -104,6 +110,12 @@
 - Mit F12 wechselst du im Spiel jederzeit zwischen alter und neuer Grafik.
 
 ## English
+
+### v0.9.1
+
+- New: F5 saves quickly, F9 loads the quicksave. There is only ever one, and it is listed in the "load" menu. "Saved" appears briefly in the middle of the screen. Switch it off with "QuickSave=0" in LoL3HD.ini.
+- New: the autosave now appears in the "load" list as well. Autosaving and normal saves stay as they are.
+- New: the mouse speed slider in the game menu (options, miscellaneous) now sets how fast the view turns at the edge of the screen. Middle = as before, left = slower. The mouse pointer keeps its speed.
 
 ### v0.8.0
 
